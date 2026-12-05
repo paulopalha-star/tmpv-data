@@ -1,10 +1,10 @@
 {
-  "generated_at": 1796486608,
+  "generated_at": 1796493810,
   "source": "openweathermap 2.5",
   "destinations": {
     "abu-dhabi-hotels-best-views": {
-      "temp_c": 24.99,
-      "feels_like_c": 25.24,
+      "temp_c": 23.99,
+      "feels_like_c": 24.25,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -21,19 +21,19 @@
         "lng": 54.3696,
         "n_hotels": 12
       },
-      "fetched_at": 1796486450
+      "fetched_at": 1796493651
     },
     "algarve-hotels-best-views": {
-      "temp_c": 17.66,
-      "feels_like_c": 17.2,
-      "condition_id": 800,
-      "condition_main": "Clear",
-      "condition_description": "clear sky",
-      "clouds_pct": 0,
+      "temp_c": 15.65,
+      "feels_like_c": 15.28,
+      "condition_id": 802,
+      "condition_main": "Clouds",
+      "condition_description": "scattered clouds",
+      "clouds_pct": 28,
       "visibility_m": 10000,
       "sunrise": 1796455903,
       "sunset": 1796490967,
-      "view_index": 92,
+      "view_index": 89,
       "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "Europe/Lisbon",
@@ -42,15 +42,15 @@
         "lng": -8.29707,
         "n_hotels": 17
       },
-      "fetched_at": 1796486452
+      "fetched_at": 1796493652
     },
     "amalfi-coast-hotels-best-view": {
-      "temp_c": 5.69,
-      "feels_like_c": 3.73,
+      "temp_c": 3.46,
+      "feels_like_c": 0.89,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
-      "clouds_pct": 0,
+      "clouds_pct": 1,
       "visibility_m": 10000,
       "sunrise": 1796451010,
       "sunset": 1796484899,
@@ -63,20 +63,20 @@
         "lng": 14.53052,
         "n_hotels": 18
       },
-      "fetched_at": 1796486453
+      "fetched_at": 1796493654
     },
     "amsterdam-hotels-best-views": {
-      "temp_c": 6.06,
-      "feels_like_c": 5.37,
+      "temp_c": 5.94,
+      "feels_like_c": 5.23,
       "condition_id": 803,
       "condition_main": "Clouds",
       "condition_description": "broken clouds",
       "clouds_pct": 75,
-      "visibility_m": 10000,
-      "sunrise": 1796455992,
+      "visibility_m": 7000,
+      "sunrise": 1796455991,
       "sunset": 1796484544,
-      "view_index": 83,
-      "view_rating": "Beautiful",
+      "view_index": 64,
+      "view_rating": "Fair",
       "visibility_source": "primary",
       "timezone": "Europe/Amsterdam",
       "coords": {
@@ -84,11 +84,11 @@
         "lng": 4.89562,
         "n_hotels": 18
       },
-      "fetched_at": 1796486454
+      "fetched_at": 1796493655
     },
     "antalya-hotels-view": {
-      "temp_c": 12.15,
-      "feels_like_c": 10.54,
+      "temp_c": 11.1,
+      "feels_like_c": 9.31,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -105,20 +105,20 @@
         "lng": 30.87566,
         "n_hotels": 7
       },
-      "fetched_at": 1796486455
+      "fetched_at": 1796493656
     },
     "aparados-da-serra-hotels-best-views": {
-      "temp_c": 25.15,
-      "feels_like_c": 25.86,
+      "temp_c": 24.59,
+      "feels_like_c": 25.32,
       "condition_id": 803,
       "condition_main": "Clouds",
       "condition_description": "broken clouds",
-      "clouds_pct": 57,
+      "clouds_pct": 65,
       "visibility_m": 10000,
       "sunrise": 1796458399,
       "sunset": 1796508485,
-      "view_index": 81,
-      "view_rating": "Beautiful",
+      "view_index": 79,
+      "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "America/Sao_Paulo",
       "coords": {
@@ -126,11 +126,11 @@
         "lng": -49.98202,
         "n_hotels": 4
       },
-      "fetched_at": 1796486456
+      "fetched_at": 1796493658
     },
     "athens-best-hotels-view": {
-      "temp_c": 9.18,
-      "feels_like_c": 6.71,
+      "temp_c": 8.34,
+      "feels_like_c": 5.9,
       "condition_id": 802,
       "condition_main": "Clouds",
       "condition_description": "scattered clouds",
@@ -147,20 +147,20 @@
         "lng": 23.73253,
         "n_hotels": 16
       },
-      "fetched_at": 1796486457
+      "fetched_at": 1796493659
     },
     "auckland-hotels-best-view": {
-      "temp_c": 17.89,
-      "feels_like_c": 18.06,
-      "condition_id": 803,
+      "temp_c": 18.31,
+      "feels_like_c": 18.49,
+      "condition_id": 801,
       "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 67,
+      "condition_description": "few clouds",
+      "clouds_pct": 20,
       "visibility_m": 10000,
-      "sunrise": 1796489706,
-      "sunset": 1796542119,
-      "view_index": 84,
-      "view_rating": "Beautiful",
+      "sunrise": 1796489707,
+      "sunset": 1796542121,
+      "view_index": 88,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "Pacific/Auckland",
       "coords": {
@@ -168,19 +168,19 @@
         "lng": 174.76347,
         "n_hotels": 17
       },
-      "fetched_at": 1796486458
+      "fetched_at": 1796493660
     },
     "bali-hotels-resorts-best-view": {
-      "temp_c": 28.29,
-      "feels_like_c": 34.1,
-      "condition_id": 803,
+      "temp_c": 27.29,
+      "feels_like_c": 31.21,
+      "condition_id": 804,
       "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 78,
+      "condition_description": "overcast clouds",
+      "clouds_pct": 85,
       "visibility_m": 10000,
       "sunrise": 1796507530,
       "sunset": 1796552880,
-      "view_index": 83,
+      "view_index": 82,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Asia/Makassar",
@@ -189,18 +189,18 @@
         "lng": 115.22907,
         "n_hotels": 22
       },
-      "fetched_at": 1796486460
+      "fetched_at": 1796493661
     },
     "best-bangkok-hotels-view": {
-      "temp_c": 30.44,
-      "feels_like_c": 35.1,
+      "temp_c": 30.06,
+      "feels_like_c": 34.94,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
-      "clouds_pct": 100,
+      "clouds_pct": 99,
       "visibility_m": 10000,
-      "sunrise": 1796426868,
-      "sunset": 1796467751,
+      "sunrise": 1796513301,
+      "sunset": 1796554167,
       "view_index": 80,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
@@ -210,18 +210,18 @@
         "lng": 100.52831,
         "n_hotels": 16
       },
-      "fetched_at": 1796486461
+      "fetched_at": 1796493663
     },
     "barcelona-hotels-best-views": {
-      "temp_c": 14.55,
-      "feels_like_c": 13.76,
+      "temp_c": 12.71,
+      "feels_like_c": 11.92,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
       "clouds_pct": 0,
       "visibility_m": 10000,
-      "sunrise": 1796454115,
-      "sunset": 1796487729,
+      "sunrise": 1796454116,
+      "sunset": 1796487728,
       "view_index": 92,
       "view_rating": "Perfect",
       "visibility_source": "primary",
@@ -231,11 +231,11 @@
         "lng": 2.16946,
         "n_hotels": 28
       },
-      "fetched_at": 1796486463
+      "fetched_at": 1796493664
     },
     "beijing-hotels-best-views": {
-      "temp_c": 3.95,
-      "feels_like_c": 2.98,
+      "temp_c": 2.95,
+      "feels_like_c": 1.33,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
@@ -252,20 +252,20 @@
         "lng": 116.44717,
         "n_hotels": 8
       },
-      "fetched_at": 1796486465
+      "fetched_at": 1796493665
     },
     "berlin-hotels-best-views": {
-      "temp_c": -1.26,
-      "feels_like_c": -4,
-      "condition_id": 701,
-      "condition_main": "Mist",
-      "condition_description": "mist",
+      "temp_c": -1.49,
+      "feels_like_c": -4.27,
+      "condition_id": 741,
+      "condition_main": "Fog",
+      "condition_description": "fog",
       "clouds_pct": 100,
-      "visibility_m": 7000,
+      "visibility_m": 900,
       "sunrise": 1796453995,
       "sunset": 1796482465,
-      "view_index": 61,
-      "view_rating": "Fair",
+      "view_index": 4,
+      "view_rating": "Obscured",
       "visibility_source": "primary",
       "timezone": "Europe/Berlin",
       "coords": {
@@ -273,18 +273,18 @@
         "lng": 13.3856,
         "n_hotels": 13
       },
-      "fetched_at": 1796486466
+      "fetched_at": 1796493666
     },
     "bhutan-hotels-best-views": {
-      "temp_c": 2.45,
-      "feels_like_c": 2.45,
+      "temp_c": 1.84,
+      "feels_like_c": 1.84,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
       "clouds_pct": 100,
       "visibility_m": 10000,
-      "sunrise": 1796431011,
-      "sunset": 1796468799,
+      "sunrise": 1796517454,
+      "sunset": 1796555205,
       "view_index": 80,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
@@ -294,19 +294,19 @@
         "lng": 89.71734,
         "n_hotels": 5
       },
-      "fetched_at": 1796486467
+      "fetched_at": 1796493667
     },
     "bodrum-hotels-best-views": {
-      "temp_c": 9.43,
-      "feels_like_c": 6.03,
-      "condition_id": 803,
+      "temp_c": 5.43,
+      "feels_like_c": 0.7,
+      "condition_id": 804,
       "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 77,
+      "condition_description": "overcast clouds",
+      "clouds_pct": 88,
       "visibility_m": 10000,
       "sunrise": 1796447328,
       "sunset": 1796482403,
-      "view_index": 83,
+      "view_index": 81,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/Istanbul",
@@ -315,20 +315,20 @@
         "lng": 27.39871,
         "n_hotels": 6
       },
-      "fetched_at": 1796486468
+      "fetched_at": 1796493669
     },
     "boston-hotels-harbor-skyline-views": {
-      "temp_c": 9.95,
-      "feels_like_c": 7.67,
-      "condition_id": 804,
-      "condition_main": "Clouds",
-      "condition_description": "overcast clouds",
-      "clouds_pct": 100,
+      "temp_c": 14.84,
+      "feels_like_c": 14.31,
+      "condition_id": 800,
+      "condition_main": "Clear",
+      "condition_description": "clear sky",
+      "clouds_pct": 6,
       "visibility_m": 10000,
       "sunrise": 1796471879,
       "sunset": 1796505122,
-      "view_index": 72,
-      "view_rating": "Good",
+      "view_index": 91,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "America/New_York",
       "coords": {
@@ -336,20 +336,20 @@
         "lng": -71.05388,
         "n_hotels": 15
       },
-      "fetched_at": 1796486469
+      "fetched_at": 1796493670
     },
     "brighton-seafront-hotels-view": {
-      "temp_c": 8.77,
-      "feels_like_c": 8.2,
+      "temp_c": 8.21,
+      "feels_like_c": 8.21,
       "condition_id": 803,
       "condition_main": "Clouds",
       "condition_description": "broken clouds",
       "clouds_pct": 75,
-      "visibility_m": 7000,
+      "visibility_m": 8000,
       "sunrise": 1796456758,
       "sunset": 1796486194,
-      "view_index": 64,
-      "view_rating": "Fair",
+      "view_index": 75,
+      "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "Europe/London",
       "coords": {
@@ -357,18 +357,18 @@
         "lng": -0.13628,
         "n_hotels": 8
       },
-      "fetched_at": 1796486470
+      "fetched_at": 1796493671
     },
     "brisbane-hotels-apartments-best-views": {
-      "temp_c": 24.24,
-      "feels_like_c": 24.97,
+      "temp_c": 23.06,
+      "feels_like_c": 23.75,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
       "clouds_pct": 100,
       "visibility_m": 10000,
-      "sunrise": 1796496308,
-      "sunset": 1796545954,
+      "sunrise": 1796496307,
+      "sunset": 1796545953,
       "view_index": 80,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
@@ -378,19 +378,19 @@
         "lng": 153.02922,
         "n_hotels": 16
       },
-      "fetched_at": 1796486472
+      "fetched_at": 1796493672
     },
     "budapest-hotels-best-view": {
-      "temp_c": -1.33,
-      "feels_like_c": -5.18,
+      "temp_c": -1.94,
+      "feels_like_c": -6.36,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
       "clouds_pct": 100,
-      "visibility_m": 9000,
+      "visibility_m": 8000,
       "sunrise": 1796451313,
       "sunset": 1796482426,
-      "view_index": 76,
+      "view_index": 72,
       "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "Europe/Budapest",
@@ -399,20 +399,20 @@
         "lng": 19.04877,
         "n_hotels": 15
       },
-      "fetched_at": 1796486473
+      "fetched_at": 1796493674
     },
     "buenos-aires-hotels-best-views": {
-      "temp_c": 29.42,
-      "feels_like_c": 30.22,
-      "condition_id": 804,
-      "condition_main": "Clouds",
-      "condition_description": "overcast clouds",
-      "clouds_pct": 100,
+      "temp_c": 29.32,
+      "feels_like_c": 28.34,
+      "condition_id": 800,
+      "condition_main": "Clear",
+      "condition_description": "clear sky",
+      "clouds_pct": 0,
       "visibility_m": 10000,
       "sunrise": 1796459623,
       "sunset": 1796511291,
-      "view_index": 72,
-      "view_rating": "Good",
+      "view_index": 92,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "America/Argentina/Buenos_Aires",
       "coords": {
@@ -420,20 +420,20 @@
         "lng": -58.37387,
         "n_hotels": 12
       },
-      "fetched_at": 1796486474
+      "fetched_at": 1796493675
     },
     "cairo-hotels-pyramid-nile-view": {
       "temp_c": 18.43,
-      "feels_like_c": 17.56,
-      "condition_id": 803,
+      "feels_like_c": 17.92,
+      "condition_id": 801,
       "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 51,
+      "condition_description": "few clouds",
+      "clouds_pct": 13,
       "visibility_m": 10000,
       "sunrise": 1796445395,
       "sunset": 1796482508,
-      "view_index": 86,
-      "view_rating": "Beautiful",
+      "view_index": 90,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "Africa/Cairo",
       "coords": {
@@ -441,19 +441,19 @@
         "lng": 31.20668,
         "n_hotels": 10
       },
-      "fetched_at": 1796486475
+      "fetched_at": 1796493676
     },
     "cambodia-hotels-best-views": {
-      "temp_c": 26.08,
-      "feels_like_c": 26.08,
+      "temp_c": 25.42,
+      "feels_like_c": 26.29,
       "condition_id": 803,
       "condition_main": "Clouds",
       "condition_description": "broken clouds",
-      "clouds_pct": 62,
+      "clouds_pct": 75,
       "visibility_m": 10000,
-      "sunrise": 1796425816,
-      "sunset": 1796467274,
-      "view_index": 85,
+      "sunrise": 1796512248,
+      "sunset": 1796553691,
+      "view_index": 83,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Asia/Phnom_Penh",
@@ -462,11 +462,11 @@
         "lng": 103.71286,
         "n_hotels": 7
       },
-      "fetched_at": 1796486476
+      "fetched_at": 1796493677
     },
     "cancun-hotels-resorts-best-view": {
-      "temp_c": 31.16,
-      "feels_like_c": 38.16,
+      "temp_c": 31.72,
+      "feels_like_c": 38.72,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -483,18 +483,18 @@
         "lng": -86.79281,
         "n_hotels": 10
       },
-      "fetched_at": 1796486477
+      "fetched_at": 1796493678
     },
     "best-cannon-beach-hotels-oceanfront-view": {
-      "temp_c": 8.18,
-      "feels_like_c": 5.97,
+      "temp_c": 8.65,
+      "feels_like_c": 6.47,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
       "clouds_pct": 100,
       "visibility_m": 10000,
-      "sunrise": 1796485301,
-      "sunset": 1796517103,
+      "sunrise": 1796485300,
+      "sunset": 1796517105,
       "view_index": 72,
       "view_rating": "Good",
       "visibility_source": "primary",
@@ -504,19 +504,19 @@
         "lng": -123.96217,
         "n_hotels": 7
       },
-      "fetched_at": 1796486478
+      "fetched_at": 1796493680
     },
     "cape-town-best-hotels-view": {
-      "temp_c": 18.59,
-      "feels_like_c": 18.15,
-      "condition_id": 800,
-      "condition_main": "Clear",
-      "condition_description": "clear sky",
-      "clouds_pct": 0,
+      "temp_c": 17.14,
+      "feels_like_c": 16.71,
+      "condition_id": 801,
+      "condition_main": "Clouds",
+      "condition_description": "few clouds",
+      "clouds_pct": 20,
       "visibility_m": 10000,
       "sunrise": 1796441301,
       "sunset": 1796492750,
-      "view_index": 92,
+      "view_index": 90,
       "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "Africa/Johannesburg",
@@ -525,15 +525,15 @@
         "lng": 18.39965,
         "n_hotels": 19
       },
-      "fetched_at": 1796486479
+      "fetched_at": 1796493681
     },
     "cappadocia-hotels-best-views": {
-      "temp_c": 1.33,
-      "feels_like_c": 1.33,
+      "temp_c": -0.67,
+      "feels_like_c": -0.67,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
-      "clouds_pct": 100,
+      "clouds_pct": 98,
       "visibility_m": 10000,
       "sunrise": 1796445794,
       "sunset": 1796480370,
@@ -546,11 +546,11 @@
         "lng": 34.82767,
         "n_hotels": 7
       },
-      "fetched_at": 1796486481
+      "fetched_at": 1796493682
     },
     "cascais-estoril-hotels-best-views": {
-      "temp_c": 16.6,
-      "feels_like_c": 16.14,
+      "temp_c": 13.66,
+      "feels_like_c": 13.22,
       "condition_id": 801,
       "condition_main": "Clouds",
       "condition_description": "few clouds",
@@ -558,7 +558,7 @@
       "visibility_m": 10000,
       "sunrise": 1796456432,
       "sunset": 1796490979,
-      "view_index": 88,
+      "view_index": 90,
       "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "Europe/Lisbon",
@@ -567,11 +567,11 @@
         "lng": -9.42316,
         "n_hotels": 12
       },
-      "fetched_at": 1796486482
+      "fetched_at": 1796493683
     },
     "chicago-hotels-romantic-lake-views": {
-      "temp_c": 11.11,
-      "feels_like_c": 10.65,
+      "temp_c": 10.3,
+      "feels_like_c": 9.84,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
@@ -588,11 +588,11 @@
         "lng": -87.62654,
         "n_hotels": 22
       },
-      "fetched_at": 1796486483
+      "fetched_at": 1796493686
     },
     "copenhagen-hotels-best-views": {
-      "temp_c": 2.65,
-      "feels_like_c": -0.76,
+      "temp_c": 2.13,
+      "feels_like_c": -0.57,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
@@ -609,19 +609,19 @@
         "lng": 12.57765,
         "n_hotels": 16
       },
-      "fetched_at": 1796486484
+      "fetched_at": 1796493687
     },
     "hotels-cornwall-sea-views": {
-      "temp_c": 13.53,
-      "feels_like_c": 13.24,
-      "condition_id": 802,
+      "temp_c": 11.53,
+      "feels_like_c": 11.35,
+      "condition_id": 803,
       "condition_main": "Clouds",
-      "condition_description": "scattered clouds",
-      "clouds_pct": 40,
+      "condition_description": "broken clouds",
+      "clouds_pct": 75,
       "visibility_m": 10000,
       "sunrise": 1796457834,
       "sunset": 1796487512,
-      "view_index": 84,
+      "view_index": 83,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/London",
@@ -630,19 +630,19 @@
         "lng": -5.12367,
         "n_hotels": 9
       },
-      "fetched_at": 1796486486
+      "fetched_at": 1796493691
     },
     "dallas-hotels-best-views": {
-      "temp_c": 21.67,
-      "feels_like_c": 22.24,
-      "condition_id": 701,
-      "condition_main": "Mist",
-      "condition_description": "mist",
-      "clouds_pct": 100,
-      "visibility_m": 9656,
+      "temp_c": 25.72,
+      "feels_like_c": 26.38,
+      "condition_id": 803,
+      "condition_main": "Clouds",
+      "condition_description": "broken clouds",
+      "clouds_pct": 75,
+      "visibility_m": 10000,
       "sunrise": 1796476515,
-      "sunset": 1796512858,
-      "view_index": 71,
+      "sunset": 1796512857,
+      "view_index": 77,
       "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "America/Chicago",
@@ -651,19 +651,19 @@
         "lng": -96.81697,
         "n_hotels": 13
       },
-      "fetched_at": 1796486487
+      "fetched_at": 1796493692
     },
     "daytona-beach-oceanfront-hotels-view": {
-      "temp_c": 26.51,
-      "feels_like_c": 26.51,
-      "condition_id": 500,
-      "condition_main": "Rain",
-      "condition_description": "light rain",
-      "clouds_pct": 40,
+      "temp_c": 27.14,
+      "feels_like_c": 29.95,
+      "condition_id": 803,
+      "condition_main": "Clouds",
+      "condition_description": "broken clouds",
+      "clouds_pct": 75,
       "visibility_m": 10000,
       "sunrise": 1796472233,
       "sunset": 1796509546,
-      "view_index": 72,
+      "view_index": 77,
       "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "America/New_York",
@@ -672,11 +672,11 @@
         "lng": -81.00404,
         "n_hotels": 5
       },
-      "fetched_at": 1796486491
+      "fetched_at": 1796493693
     },
     "doha-hotels-resorts-best-views": {
-      "temp_c": 24.05,
-      "feels_like_c": 24.08,
+      "temp_c": 23.05,
+      "feels_like_c": 23.08,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -693,20 +693,20 @@
         "lng": 51.54147,
         "n_hotels": 15
       },
-      "fetched_at": 1796486494
+      "fetched_at": 1796493695
     },
     "dubai-hotels-best-views": {
-      "temp_c": 26,
-      "feels_like_c": 26,
-      "condition_id": 800,
-      "condition_main": "Clear",
-      "condition_description": "clear sky",
-      "clouds_pct": 0,
+      "temp_c": 23.52,
+      "feels_like_c": 23.52,
+      "condition_id": 803,
+      "condition_main": "Clouds",
+      "condition_description": "broken clouds",
+      "clouds_pct": 57,
       "visibility_m": 10000,
       "sunrise": 1796439018,
       "sunset": 1796477362,
-      "view_index": 92,
-      "view_rating": "Perfect",
+      "view_index": 85,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Asia/Dubai",
       "coords": {
@@ -714,20 +714,20 @@
         "lng": 55.20454,
         "n_hotels": 21
       },
-      "fetched_at": 1796486496
+      "fetched_at": 1796493696
     },
     "durban-hotels-best-ocean-views": {
-      "temp_c": 21.49,
-      "feels_like_c": 21.55,
+      "temp_c": 19.82,
+      "feels_like_c": 19.89,
       "condition_id": 803,
       "condition_main": "Clouds",
       "condition_description": "broken clouds",
-      "clouds_pct": 80,
+      "clouds_pct": 83,
       "visibility_m": 10000,
       "sunrise": 1796438863,
       "sunset": 1796489122,
-      "view_index": 76,
-      "view_rating": "Good",
+      "view_index": 82,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Africa/Johannesburg",
       "coords": {
@@ -735,20 +735,20 @@
         "lng": 31.03567,
         "n_hotels": 5
       },
-      "fetched_at": 1796486499
+      "fetched_at": 1796493697
     },
     "edinburgh-hotels-best-views": {
-      "temp_c": 8.51,
-      "feels_like_c": 8.51,
-      "condition_id": 500,
-      "condition_main": "Rain",
-      "condition_description": "light rain",
-      "clouds_pct": 100,
+      "temp_c": 8.02,
+      "feels_like_c": 8.02,
+      "condition_id": 803,
+      "condition_main": "Clouds",
+      "condition_description": "broken clouds",
+      "clouds_pct": 75,
       "visibility_m": 10000,
       "sunrise": 1796459130,
-      "sunset": 1796485291,
-      "view_index": 68,
-      "view_rating": "Good",
+      "sunset": 1796485292,
+      "view_index": 83,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/London",
       "coords": {
@@ -756,20 +756,20 @@
         "lng": -3.1967,
         "n_hotels": 9
       },
-      "fetched_at": 1796486503
+      "fetched_at": 1796493698
     },
     "finger-lakes-hotels-best-views": {
-      "temp_c": 14.76,
-      "feels_like_c": 14.09,
-      "condition_id": 500,
-      "condition_main": "Rain",
-      "condition_description": "light rain",
-      "clouds_pct": 99,
-      "visibility_m": 8477,
+      "temp_c": 11.8,
+      "feels_like_c": 11.05,
+      "condition_id": 701,
+      "condition_main": "Mist",
+      "condition_description": "mist",
+      "clouds_pct": 100,
+      "visibility_m": 9656,
       "sunrise": 1796473356,
       "sunset": 1796506478,
-      "view_index": 56,
-      "view_rating": "Fair",
+      "view_index": 71,
+      "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "America/New_York",
       "coords": {
@@ -777,11 +777,11 @@
         "lng": -76.95264,
         "n_hotels": 3
       },
-      "fetched_at": 1796486505
+      "fetched_at": 1796493700
     },
     "florence-hotel-views": {
-      "temp_c": 8.76,
-      "feels_like_c": 8.76,
+      "temp_c": 7.32,
+      "feels_like_c": 7.32,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -798,20 +798,20 @@
         "lng": 11.25935,
         "n_hotels": 15
       },
-      "fetched_at": 1796486507
+      "fetched_at": 1796493701
     },
     "fort-lauderdale-hotels-ocean-view": {
-      "temp_c": 28.5,
-      "feels_like_c": 32.66,
-      "condition_id": 802,
+      "temp_c": 29.37,
+      "feels_like_c": 33.97,
+      "condition_id": 801,
       "condition_main": "Clouds",
-      "condition_description": "scattered clouds",
-      "clouds_pct": 40,
+      "condition_description": "few clouds",
+      "clouds_pct": 20,
       "visibility_m": 10000,
       "sunrise": 1796471626,
       "sunset": 1796509721,
-      "view_index": 84,
-      "view_rating": "Beautiful",
+      "view_index": 88,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "America/New_York",
       "coords": {
@@ -819,11 +819,11 @@
         "lng": -80.10527,
         "n_hotels": 8
       },
-      "fetched_at": 1796486508
+      "fetched_at": 1796493702
     },
     "funchal-hotels-ocean-view": {
-      "temp_c": 22.09,
-      "feels_like_c": 22.42,
+      "temp_c": 20.46,
+      "feels_like_c": 20.7,
       "condition_id": 801,
       "condition_main": "Clouds",
       "condition_description": "few clouds",
@@ -831,7 +831,7 @@
       "visibility_m": 10000,
       "sunrise": 1796457308,
       "sunset": 1796493702,
-      "view_index": 88,
+      "view_index": 90,
       "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "Atlantic/Madeira",
@@ -840,15 +840,15 @@
         "lng": -16.92034,
         "n_hotels": 8
       },
-      "fetched_at": 1796486509
+      "fetched_at": 1796493703
     },
     "galapagos-hotels-best-views": {
-      "temp_c": 23.86,
-      "feels_like_c": 24.91,
+      "temp_c": 26.08,
+      "feels_like_c": 26.08,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
-      "clouds_pct": 97,
+      "clouds_pct": 96,
       "visibility_m": 10000,
       "sunrise": 1796471249,
       "sunset": 1796515013,
@@ -861,19 +861,19 @@
         "lng": -90.339,
         "n_hotels": 3
       },
-      "fetched_at": 1796486510
+      "fetched_at": 1796493705
     },
     "geneva-hotels-best-lake-geneva-views": {
       "temp_c": 3.19,
-      "feels_like_c": 1.19,
+      "feels_like_c": 0.26,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
       "clouds_pct": 100,
-      "visibility_m": 8000,
+      "visibility_m": 9000,
       "sunrise": 1796454122,
       "sunset": 1796485813,
-      "view_index": 72,
+      "view_index": 76,
       "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "Europe/Zurich",
@@ -882,20 +882,20 @@
         "lng": 6.14662,
         "n_hotels": 8
       },
-      "fetched_at": 1796486511
+      "fetched_at": 1796493706
     },
     "gold-coast-hotels-best-view": {
       "temp_c": 21.8,
       "feels_like_c": 22.46,
-      "condition_id": 502,
-      "condition_main": "Rain",
-      "condition_description": "heavy intensity rain",
-      "clouds_pct": 4,
+      "condition_id": 803,
+      "condition_main": "Clouds",
+      "condition_description": "broken clouds",
+      "clouds_pct": 75,
       "visibility_m": 10000,
       "sunrise": 1796496136,
       "sunset": 1796545928,
-      "view_index": 67,
-      "view_rating": "Good",
+      "view_index": 83,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Australia/Brisbane",
       "coords": {
@@ -903,20 +903,20 @@
         "lng": 153.43824,
         "n_hotels": 11
       },
-      "fetched_at": 1796486512
+      "fetched_at": 1796493707
     },
     "guangzhou-hotels-best-views": {
-      "temp_c": 24.98,
-      "feels_like_c": 25.83,
-      "condition_id": 801,
+      "temp_c": 24.9,
+      "feels_like_c": 25.67,
+      "condition_id": 802,
       "condition_main": "Clouds",
-      "condition_description": "few clouds",
-      "clouds_pct": 12,
+      "condition_description": "scattered clouds",
+      "clouds_pct": 40,
       "visibility_m": 10000,
       "sunrise": 1796511263,
       "sunset": 1796550063,
-      "view_index": 91,
-      "view_rating": "Perfect",
+      "view_index": 87,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Asia/Shanghai",
       "coords": {
@@ -924,20 +924,20 @@
         "lng": 113.32054,
         "n_hotels": 9
       },
-      "fetched_at": 1796486514
+      "fetched_at": 1796493708
     },
     "half-moon-bay-hotels-best-ocean-view": {
-      "temp_c": 8.44,
-      "feels_like_c": 7.83,
-      "condition_id": 803,
+      "temp_c": 12.27,
+      "feels_like_c": 11.51,
+      "condition_id": 801,
       "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 75,
+      "condition_description": "few clouds",
+      "clouds_pct": 20,
       "visibility_m": 10000,
       "sunrise": 1796483380,
       "sunset": 1796518306,
-      "view_index": 77,
-      "view_rating": "Good",
+      "view_index": 88,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "America/Los_Angeles",
       "coords": {
@@ -945,20 +945,20 @@
         "lng": -122.46504,
         "n_hotels": 4
       },
-      "fetched_at": 1796486515
+      "fetched_at": 1796493710
     },
     "hamburg-hotels-best-views": {
-      "temp_c": -1.08,
-      "feels_like_c": -3.79,
-      "condition_id": 701,
-      "condition_main": "Mist",
-      "condition_description": "mist",
+      "temp_c": -1.1,
+      "feels_like_c": -3.07,
+      "condition_id": 804,
+      "condition_main": "Clouds",
+      "condition_description": "overcast clouds",
       "clouds_pct": 100,
-      "visibility_m": 3900,
-      "sunrise": 1796455133,
-      "sunset": 1796482956,
-      "view_index": 29,
-      "view_rating": "Limited",
+      "visibility_m": 7000,
+      "sunrise": 1796455132,
+      "sunset": 1796482957,
+      "view_index": 61,
+      "view_rating": "Fair",
       "visibility_source": "primary",
       "timezone": "Europe/Berlin",
       "coords": {
@@ -966,15 +966,15 @@
         "lng": 9.99307,
         "n_hotels": 12
       },
-      "fetched_at": 1796486516
+      "fetched_at": 1796493711
     },
     "hong-kong-hotel-views": {
-      "temp_c": 24.54,
-      "feels_like_c": 25.32,
+      "temp_c": 24.08,
+      "feels_like_c": 25.05,
       "condition_id": 802,
       "condition_main": "Clouds",
       "condition_description": "scattered clouds",
-      "clouds_pct": 32,
+      "clouds_pct": 35,
       "visibility_m": 10000,
       "sunrise": 1796510962,
       "sunset": 1796549955,
@@ -987,20 +987,20 @@
         "lng": 114.17188,
         "n_hotels": 15
       },
-      "fetched_at": 1796486517
+      "fetched_at": 1796493712
     },
     "honolulu-hotels-best-waikiki-view": {
-      "temp_c": 23.04,
-      "feels_like_c": 23.28,
-      "condition_id": 801,
+      "temp_c": 23.42,
+      "feels_like_c": 23.8,
+      "condition_id": 804,
       "condition_main": "Clouds",
-      "condition_description": "few clouds",
-      "clouds_pct": 20,
+      "condition_description": "overcast clouds",
+      "clouds_pct": 100,
       "visibility_m": 10000,
-      "sunrise": 1796489717,
+      "sunrise": 1796489716,
       "sunset": 1796528948,
-      "view_index": 90,
-      "view_rating": "Perfect",
+      "view_index": 72,
+      "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "Pacific/Honolulu",
       "coords": {
@@ -1008,20 +1008,20 @@
         "lng": -157.82662,
         "n_hotels": 13
       },
-      "fetched_at": 1796486518
+      "fetched_at": 1796493713
     },
     "istanbul-hotels-best-views": {
-      "temp_c": 6.38,
-      "feels_like_c": 2.22,
-      "condition_id": 803,
-      "condition_main": "Clouds",
-      "condition_description": "broken clouds",
+      "temp_c": 5.2,
+      "feels_like_c": 0.88,
+      "condition_id": 500,
+      "condition_main": "Rain",
+      "condition_description": "light rain",
       "clouds_pct": 75,
       "visibility_m": 10000,
-      "sunrise": 1796447609,
-      "sunset": 1796481356,
-      "view_index": 83,
-      "view_rating": "Beautiful",
+      "sunrise": 1796447611,
+      "sunset": 1796481358,
+      "view_index": 71,
+      "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "Europe/Istanbul",
       "coords": {
@@ -1029,19 +1029,19 @@
         "lng": 28.99479,
         "n_hotels": 17
       },
-      "fetched_at": 1796486519
+      "fetched_at": 1796493714
     },
     "kruger-hotels-best-views": {
-      "temp_c": 22.76,
-      "feels_like_c": 22.76,
-      "condition_id": 803,
+      "temp_c": 20.02,
+      "feels_like_c": 19.91,
+      "condition_id": 802,
       "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 51,
+      "condition_description": "scattered clouds",
+      "clouds_pct": 42,
       "visibility_m": 10000,
       "sunrise": 1796439478,
       "sunset": 1796488333,
-      "view_index": 82,
+      "view_index": 87,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Africa/Johannesburg",
@@ -1050,20 +1050,20 @@
         "lng": 31.39879,
         "n_hotels": 10
       },
-      "fetched_at": 1796486520
+      "fetched_at": 1796493716
     },
     "kuala-lumpur-hotels-best-views": {
       "temp_c": 22.91,
       "feels_like_c": 22.93,
-      "condition_id": 801,
-      "condition_main": "Clouds",
-      "condition_description": "few clouds",
+      "condition_id": 500,
+      "condition_main": "Rain",
+      "condition_description": "light rain",
       "clouds_pct": 20,
       "visibility_m": 10000,
       "sunrise": 1796511948,
       "sunset": 1796554953,
-      "view_index": 90,
-      "view_rating": "Perfect",
+      "view_index": 78,
+      "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "Asia/Kuala_Lumpur",
       "coords": {
@@ -1071,17 +1071,17 @@
         "lng": 101.70899,
         "n_hotels": 9
       },
-      "fetched_at": 1796486522
+      "fetched_at": 1796493717
     },
     "kyoto-hotels-best-views": {
-      "temp_c": 13.41,
-      "feels_like_c": 13.1,
+      "temp_c": 16.16,
+      "feels_like_c": 16.02,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
-      "clouds_pct": 93,
+      "clouds_pct": 95,
       "visibility_m": 10000,
-      "sunrise": 1796507434,
+      "sunrise": 1796507433,
       "sunset": 1796543116,
       "view_index": 81,
       "view_rating": "Beautiful",
@@ -1092,11 +1092,11 @@
         "lng": 135.76459,
         "n_hotels": 16
       },
-      "fetched_at": 1796486523
+      "fetched_at": 1796493718
     },
     "laguna-beach-hotels-ocean-view": {
-      "temp_c": 12.45,
-      "feels_like_c": 11.4,
+      "temp_c": 16.96,
+      "feels_like_c": 16.17,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -1113,19 +1113,19 @@
         "lng": -117.76776,
         "n_hotels": 6
       },
-      "fetched_at": 1796486524
+      "fetched_at": 1796493719
     },
     "lake-como-hotels-best-views": {
-      "temp_c": 5.85,
-      "feels_like_c": 5.85,
+      "temp_c": 5.93,
+      "feels_like_c": 5.93,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
-      "clouds_pct": 1,
-      "visibility_m": 4838,
+      "clouds_pct": 0,
+      "visibility_m": 3434,
       "sunrise": 1796453333,
       "sunset": 1796485165,
-      "view_index": 44,
+      "view_index": 28,
       "view_rating": "Limited",
       "visibility_source": "primary",
       "timezone": "Europe/Rome",
@@ -1134,41 +1134,41 @@
         "lng": 9.13847,
         "n_hotels": 10
       },
-      "fetched_at": 1796486525
+      "fetched_at": 1796493721
     },
     "lake-district-hotels-best-view": {
-      "temp_c": 9.38,
-      "feels_like_c": 9.38,
+      "temp_c": 9.41,
+      "feels_like_c": 9.41,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
       "clouds_pct": 100,
-      "visibility_m": null,
+      "visibility_m": 1800,
       "sunrise": 1796458520,
       "sunset": 1796485787,
-      "view_index": 80,
-      "view_rating": "Beautiful",
-      "visibility_source": "primary",
+      "view_index": 10,
+      "view_rating": "Obscured",
+      "visibility_source": "airport",
       "timezone": "Europe/London",
       "coords": {
         "lat": 54.39518,
         "lng": -2.95859,
         "n_hotels": 9
       },
-      "fetched_at": 1796486527
+      "fetched_at": 1796493722
     },
     "lake-garda-hotels-best-views-romantic-holidays": {
-      "temp_c": 6.51,
-      "feels_like_c": 6.51,
+      "temp_c": 6.99,
+      "feels_like_c": 6.99,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
-      "clouds_pct": 6,
-      "visibility_m": 4182,
+      "clouds_pct": 0,
+      "visibility_m": 7575,
       "sunrise": 1796452919,
       "sunset": 1796484846,
-      "view_index": 36,
-      "view_rating": "Limited",
+      "view_index": 78,
+      "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "Europe/Rome",
       "coords": {
@@ -1176,20 +1176,20 @@
         "lng": 10.66754,
         "n_hotels": 8
       },
-      "fetched_at": 1796486528
+      "fetched_at": 1796493723
     },
     "las-vegas-hotels-strip-view": {
-      "temp_c": 8.57,
-      "feels_like_c": 4.62,
-      "condition_id": 802,
-      "condition_main": "Clouds",
-      "condition_description": "scattered clouds",
-      "clouds_pct": 40,
+      "temp_c": 11.89,
+      "feels_like_c": 10.18,
+      "condition_id": 800,
+      "condition_main": "Clear",
+      "condition_description": "clear sky",
+      "clouds_pct": 0,
       "visibility_m": 10000,
       "sunrise": 1796481413,
       "sunset": 1796516771,
-      "view_index": 84,
-      "view_rating": "Beautiful",
+      "view_index": 92,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "America/Los_Angeles",
       "coords": {
@@ -1197,19 +1197,19 @@
         "lng": -115.1705,
         "n_hotels": 12
       },
-      "fetched_at": 1796486529
+      "fetched_at": 1796493724
     },
     "lisbon-hotels-best-views": {
-      "temp_c": 15.46,
-      "feels_like_c": 14.99,
-      "condition_id": 801,
-      "condition_main": "Clouds",
-      "condition_description": "few clouds",
-      "clouds_pct": 20,
+      "temp_c": 14.2,
+      "feels_like_c": 13.76,
+      "condition_id": 800,
+      "condition_main": "Clear",
+      "condition_description": "clear sky",
+      "clouds_pct": 0,
       "visibility_m": 10000,
       "sunrise": 1796456369,
       "sunset": 1796490909,
-      "view_index": 88,
+      "view_index": 92,
       "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "Europe/Lisbon",
@@ -1218,20 +1218,20 @@
         "lng": -9.14661,
         "n_hotels": 22
       },
-      "fetched_at": 1796486530
+      "fetched_at": 1796493726
     },
     "llandudno-seafront-hotels-sea-view": {
-      "temp_c": 11.3,
-      "feels_like_c": 10.86,
+      "temp_c": 10.74,
+      "feels_like_c": 10.3,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
-      "clouds_pct": 99,
-      "visibility_m": 9695,
+      "clouds_pct": 100,
+      "visibility_m": 10000,
       "sunrise": 1796458378,
       "sunset": 1796486343,
-      "view_index": 79,
-      "view_rating": "Good",
+      "view_index": 80,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/London",
       "coords": {
@@ -1239,20 +1239,20 @@
         "lng": -3.82085,
         "n_hotels": 5
       },
-      "fetched_at": 1796486531
+      "fetched_at": 1796493727
     },
     "london-hotel-views": {
-      "temp_c": 9.63,
-      "feels_like_c": 8.02,
+      "temp_c": 9.39,
+      "feels_like_c": 8.67,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
       "clouds_pct": 100,
-      "visibility_m": 7000,
+      "visibility_m": 10000,
       "sunrise": 1796456940,
       "sunset": 1796485993,
-      "view_index": 61,
-      "view_rating": "Fair",
+      "view_index": 80,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/London",
       "coords": {
@@ -1260,11 +1260,11 @@
         "lng": -0.09624,
         "n_hotels": 25
       },
-      "fetched_at": 1796486532
+      "fetched_at": 1796493728
     },
     "hotels-los-angeles-best-views": {
-      "temp_c": 12.01,
-      "feels_like_c": 10.7,
+      "temp_c": 15.75,
+      "feels_like_c": 14.48,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -1281,20 +1281,20 @@
         "lng": -118.34115,
         "n_hotels": 14
       },
-      "fetched_at": 1796486533
+      "fetched_at": 1796493729
     },
     "lugano-hotels-best-lake-views": {
-      "temp_c": 6.38,
-      "feels_like_c": 6.38,
+      "temp_c": 7.47,
+      "feels_like_c": 7.47,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
-      "clouds_pct": 0,
-      "visibility_m": 10000,
+      "clouds_pct": 4,
+      "visibility_m": 8534,
       "sunrise": 1796453398,
       "sunset": 1796485187,
-      "view_index": 92,
-      "view_rating": "Perfect",
+      "view_index": 85,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/Zurich",
       "coords": {
@@ -1302,20 +1302,20 @@
         "lng": 8.95836,
         "n_hotels": 9
       },
-      "fetched_at": 1796486535
+      "fetched_at": 1796493731
     },
     "lyon-hotels-best-views": {
-      "temp_c": 3.37,
-      "feels_like_c": 0.11,
-      "condition_id": 701,
-      "condition_main": "Mist",
-      "condition_description": "mist",
+      "temp_c": 2.71,
+      "feels_like_c": -0.69,
+      "condition_id": 804,
+      "condition_main": "Clouds",
+      "condition_description": "overcast clouds",
       "clouds_pct": 100,
-      "visibility_m": 5000,
+      "visibility_m": 6000,
       "sunrise": 1796454339,
       "sunset": 1796486226,
-      "view_index": 40,
-      "view_rating": "Limited",
+      "view_index": 51,
+      "view_rating": "Fair",
       "visibility_source": "primary",
       "timezone": "Europe/Paris",
       "coords": {
@@ -1323,20 +1323,20 @@
         "lng": 4.83478,
         "n_hotels": 5
       },
-      "fetched_at": 1796486536
+      "fetched_at": 1796493732
     },
     "madeira-best-hotels-ocean-view": {
-      "temp_c": 11.71,
-      "feels_like_c": 11.05,
-      "condition_id": 500,
-      "condition_main": "Rain",
-      "condition_description": "light rain",
-      "clouds_pct": 54,
+      "temp_c": 9.9,
+      "feels_like_c": 9.9,
+      "condition_id": 801,
+      "condition_main": "Clouds",
+      "condition_description": "few clouds",
+      "clouds_pct": 20,
       "visibility_m": 10000,
       "sunrise": 1796457354,
       "sunset": 1796493721,
-      "view_index": 69,
-      "view_rating": "Good",
+      "view_index": 90,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "Atlantic/Madeira",
       "coords": {
@@ -1344,19 +1344,19 @@
         "lng": -17.05634,
         "n_hotels": 6
       },
-      "fetched_at": 1796486537
+      "fetched_at": 1796493733
     },
     "madrid-hotels-best-views": {
-      "temp_c": 7.79,
-      "feels_like_c": 7.08,
-      "condition_id": 701,
-      "condition_main": "Mist",
-      "condition_description": "mist",
+      "temp_c": 6.38,
+      "feels_like_c": 4.13,
+      "condition_id": 741,
+      "condition_main": "Fog",
+      "condition_description": "fog",
       "clouds_pct": 100,
-      "visibility_m": 3000,
+      "visibility_m": 150,
       "sunrise": 1796455352,
       "sunset": 1796489313,
-      "view_index": 18,
+      "view_index": 1,
       "view_rating": "Obscured",
       "visibility_source": "primary",
       "timezone": "Europe/Madrid",
@@ -1365,16 +1365,16 @@
         "lng": -3.70043,
         "n_hotels": 20
       },
-      "fetched_at": 1796486538
+      "fetched_at": 1796493734
     },
     "maldives-hotels-ocean-view": {
-      "temp_c": 28.02,
-      "feels_like_c": 32.31,
+      "temp_c": 29.02,
+      "feels_like_c": 35.93,
       "condition_id": 500,
       "condition_main": "Rain",
       "condition_description": "light rain",
       "clouds_pct": 100,
-      "visibility_m": 9902,
+      "visibility_m": 10000,
       "sunrise": 1796432449,
       "sunset": 1796475251,
       "view_index": 68,
@@ -1386,20 +1386,20 @@
         "lng": 73.28575,
         "n_hotels": 11
       },
-      "fetched_at": 1796486539
+      "fetched_at": 1796493736
     },
     "mallorca-hotels-best-sea-views": {
-      "temp_c": 13.48,
-      "feels_like_c": 13.08,
+      "temp_c": 12.7,
+      "feels_like_c": 12.25,
       "condition_id": 803,
       "condition_main": "Clouds",
       "condition_description": "broken clouds",
-      "clouds_pct": 70,
+      "clouds_pct": 75,
       "visibility_m": 10000,
       "sunrise": 1796453673,
       "sunset": 1796487890,
-      "view_index": 78,
-      "view_rating": "Good",
+      "view_index": 83,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/Madrid",
       "coords": {
@@ -1407,20 +1407,20 @@
         "lng": 2.75657,
         "n_hotels": 8
       },
-      "fetched_at": 1796486540
+      "fetched_at": 1796493737
     },
     "manila-hotels-best-view": {
-      "temp_c": 27.67,
-      "feels_like_c": 30.4,
-      "condition_id": 801,
+      "temp_c": 27.57,
+      "feels_like_c": 30.55,
+      "condition_id": 803,
       "condition_main": "Clouds",
-      "condition_description": "few clouds",
-      "clouds_pct": 20,
+      "condition_description": "broken clouds",
+      "clouds_pct": 75,
       "visibility_m": 10000,
-      "sunrise": 1796422033,
-      "sunset": 1796462745,
-      "view_index": 90,
-      "view_rating": "Perfect",
+      "sunrise": 1796508467,
+      "sunset": 1796549161,
+      "view_index": 83,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Asia/Manila",
       "coords": {
@@ -1428,11 +1428,11 @@
         "lng": 121.02074,
         "n_hotels": 7
       },
-      "fetched_at": 1796486541
+      "fetched_at": 1796493738
     },
     "marrakech-hotels-medina-atlas-view": {
-      "temp_c": 22.92,
-      "feels_like_c": 22.13,
+      "temp_c": 19.92,
+      "feels_like_c": 18.86,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -1449,20 +1449,20 @@
         "lng": -8.00249,
         "n_hotels": 9
       },
-      "fetched_at": 1796486543
+      "fetched_at": 1796493739
     },
     "hotels-marseille-best-view": {
-      "temp_c": 13.69,
-      "feels_like_c": 13.15,
-      "condition_id": 802,
+      "temp_c": 10.59,
+      "feels_like_c": 9.92,
+      "condition_id": 801,
       "condition_main": "Clouds",
-      "condition_description": "scattered clouds",
-      "clouds_pct": 26,
-      "visibility_m": 10000,
+      "condition_description": "few clouds",
+      "clouds_pct": 19,
+      "visibility_m": 7000,
       "sunrise": 1796453706,
       "sunset": 1796486605,
-      "view_index": 87,
-      "view_rating": "Beautiful",
+      "view_index": 69,
+      "view_rating": "Good",
       "visibility_source": "airport",
       "timezone": "Europe/Paris",
       "coords": {
@@ -1470,18 +1470,18 @@
         "lng": 5.36508,
         "n_hotels": 8
       },
-      "fetched_at": 1796486544
+      "fetched_at": 1796493740
     },
     "melbourne-hotels-best-views": {
-      "temp_c": 16.02,
-      "feels_like_c": 15.82,
+      "temp_c": 14.7,
+      "feels_like_c": 14.45,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
       "clouds_pct": 1,
       "visibility_m": 10000,
-      "sunrise": 1796496691,
-      "sunset": 1796549442,
+      "sunrise": 1796496692,
+      "sunset": 1796549441,
       "view_index": 92,
       "view_rating": "Perfect",
       "visibility_source": "primary",
@@ -1491,11 +1491,11 @@
         "lng": 144.96478,
         "n_hotels": 19
       },
-      "fetched_at": 1796486545
+      "fetched_at": 1796493742
     },
     "mexico-city-hotels-best-views": {
-      "temp_c": 15.47,
-      "feels_like_c": 14.4,
+      "temp_c": 19.05,
+      "feels_like_c": 18.08,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -1512,20 +1512,20 @@
         "lng": -99.17305,
         "n_hotels": 11
       },
-      "fetched_at": 1796486546
+      "fetched_at": 1796493743
     },
     "miami-beach-best-oceanfront-hotels-view": {
-      "temp_c": 29.06,
-      "feels_like_c": 34.47,
+      "temp_c": 29.46,
+      "feels_like_c": 33.97,
       "condition_id": 801,
       "condition_main": "Clouds",
       "condition_description": "few clouds",
-      "clouds_pct": 16,
-      "visibility_m": 10000,
+      "clouds_pct": 19,
+      "visibility_m": 9077,
       "sunrise": 1796471593,
       "sunset": 1796509765,
-      "view_index": 89,
-      "view_rating": "Perfect",
+      "view_index": 84,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "America/New_York",
       "coords": {
@@ -1533,20 +1533,20 @@
         "lng": -80.12669,
         "n_hotels": 18
       },
-      "fetched_at": 1796486547
+      "fetched_at": 1796493744
     },
     "milan-hotels-best-duomo-views": {
-      "temp_c": 7.46,
-      "feels_like_c": 6.95,
-      "condition_id": 800,
-      "condition_main": "Clear",
-      "condition_description": "clear sky",
-      "clouds_pct": 0,
-      "visibility_m": 10000,
+      "temp_c": 5.68,
+      "feels_like_c": 5.68,
+      "condition_id": 801,
+      "condition_main": "Clouds",
+      "condition_description": "few clouds",
+      "clouds_pct": 11,
+      "visibility_m": 4925,
       "sunrise": 1796453230,
-      "sunset": 1796485243,
-      "view_index": 92,
-      "view_rating": "Perfect",
+      "sunset": 1796485245,
+      "view_index": 44,
+      "view_rating": "Limited",
       "visibility_source": "primary",
       "timezone": "Europe/Rome",
       "coords": {
@@ -1554,18 +1554,18 @@
         "lng": 9.19221,
         "n_hotels": 11
       },
-      "fetched_at": 1796486548
+      "fetched_at": 1796493745
     },
     "mumbai-hotels-best-sea-view": {
       "temp_c": 29.01,
-      "feels_like_c": 29.8,
+      "feels_like_c": 29.44,
       "condition_id": 711,
       "condition_main": "Smoke",
       "condition_description": "smoke",
       "clouds_pct": 0,
       "visibility_m": 3000,
-      "sunrise": 1796434079,
-      "sunset": 1796473841,
+      "sunrise": 1796434078,
+      "sunset": 1796473840,
       "view_index": 23,
       "view_rating": "Obscured",
       "visibility_source": "primary",
@@ -1575,15 +1575,15 @@
         "lng": 72.82603,
         "n_hotels": 10
       },
-      "fetched_at": 1796486549
+      "fetched_at": 1796493747
     },
     "munich-hotels-best-views": {
-      "temp_c": -3,
-      "feels_like_c": -3,
+      "temp_c": -3.46,
+      "feels_like_c": -6.64,
       "condition_id": 802,
       "condition_main": "Clouds",
       "condition_description": "scattered clouds",
-      "clouds_pct": 29,
+      "clouds_pct": 27,
       "visibility_m": 10000,
       "sunrise": 1796453260,
       "sunset": 1796484070,
@@ -1596,11 +1596,11 @@
         "lng": 11.57131,
         "n_hotels": 7
       },
-      "fetched_at": 1796486551
+      "fetched_at": 1796493748
     },
     "mykonos-hotels-best-views": {
-      "temp_c": 10.98,
-      "feels_like_c": 9.75,
+      "temp_c": 9.98,
+      "feels_like_c": 6.23,
       "condition_id": 803,
       "condition_main": "Clouds",
       "condition_description": "broken clouds",
@@ -1617,19 +1617,19 @@
         "lng": 25.35476,
         "n_hotels": 17
       },
-      "fetched_at": 1796486552
+      "fetched_at": 1796493749
     },
     "myrtle-beach-hotels-ocean-view": {
-      "temp_c": 23.92,
-      "feels_like_c": 24.69,
-      "condition_id": 804,
+      "temp_c": 25.59,
+      "feels_like_c": 26.32,
+      "condition_id": 803,
       "condition_main": "Clouds",
-      "condition_description": "overcast clouds",
-      "clouds_pct": 100,
+      "condition_description": "broken clouds",
+      "clouds_pct": 75,
       "visibility_m": 10000,
       "sunrise": 1796472334,
       "sunset": 1796508419,
-      "view_index": 72,
+      "view_index": 77,
       "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "America/New_York",
@@ -1638,41 +1638,41 @@
         "lng": -78.86776,
         "n_hotels": 14
       },
-      "fetched_at": 1796486553
+      "fetched_at": 1796493750
     },
     "napa-valley-hotels-vineyard-view": {
-      "temp_c": 4.6,
-      "feels_like_c": 4.6,
+      "temp_c": 10.63,
+      "feels_like_c": 9.84,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
-      "clouds_pct": 7,
-      "visibility_m": 10000,
+      "clouds_pct": 5,
+      "visibility_m": 5278,
       "sunrise": 1796483527,
       "sunset": 1796518141,
-      "view_index": 91,
-      "view_rating": "Perfect",
-      "visibility_source": "airport",
+      "view_index": 49,
+      "view_rating": "Fair",
+      "visibility_source": "primary",
       "timezone": "America/Los_Angeles",
       "coords": {
         "lat": 38.44315,
         "lng": -122.42799,
         "n_hotels": 7
       },
-      "fetched_at": 1796486554
+      "fetched_at": 1796493752
     },
     "new-york-hotel-views": {
-      "temp_c": 15.52,
-      "feels_like_c": 15.29,
-      "condition_id": 803,
-      "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 75,
+      "temp_c": 18.16,
+      "feels_like_c": 17.91,
+      "condition_id": 800,
+      "condition_main": "Clear",
+      "condition_description": "clear sky",
+      "clouds_pct": 0,
       "visibility_m": 10000,
       "sunrise": 1796472288,
-      "sunset": 1796506124,
-      "view_index": 77,
-      "view_rating": "Good",
+      "sunset": 1796506121,
+      "view_index": 92,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "America/New_York",
       "coords": {
@@ -1680,11 +1680,11 @@
         "lng": -73.98619,
         "n_hotels": 32
       },
-      "fetched_at": 1796486555
+      "fetched_at": 1796493753
     },
     "niagara-falls-hotels-with-falls-view-canada": {
-      "temp_c": 12.19,
-      "feels_like_c": 11.68,
+      "temp_c": 10.26,
+      "feels_like_c": 9.43,
       "condition_id": 803,
       "condition_main": "Clouds",
       "condition_description": "broken clouds",
@@ -1701,20 +1701,20 @@
         "lng": -79.08052,
         "n_hotels": 10
       },
-      "fetched_at": 1796486556
+      "fetched_at": 1796493754
     },
     "nice-hotels-best-beach-views": {
-      "temp_c": 11.89,
-      "feels_like_c": 11.09,
-      "condition_id": 800,
-      "condition_main": "Clear",
-      "condition_description": "clear sky",
-      "clouds_pct": 0,
+      "temp_c": 10.45,
+      "feels_like_c": 9.14,
+      "condition_id": 803,
+      "condition_main": "Clouds",
+      "condition_description": "broken clouds",
+      "clouds_pct": 75,
       "visibility_m": 10000,
       "sunrise": 1796453329,
-      "sunset": 1796486065,
-      "view_index": 92,
-      "view_rating": "Perfect",
+      "sunset": 1796486068,
+      "view_index": 83,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/Paris",
       "coords": {
@@ -1722,18 +1722,18 @@
         "lng": 7.26685,
         "n_hotels": 6
       },
-      "fetched_at": 1796486557
+      "fetched_at": 1796493755
     },
     "osaka-hotels-best-views": {
-      "temp_c": 15.6,
-      "feels_like_c": 15.04,
+      "temp_c": 16.24,
+      "feels_like_c": 15.8,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
       "clouds_pct": 100,
       "visibility_m": 10000,
-      "sunrise": 1796507450,
-      "sunset": 1796543227,
+      "sunrise": 1796507451,
+      "sunset": 1796543225,
       "view_index": 80,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
@@ -1743,16 +1743,16 @@
         "lng": 135.49847,
         "n_hotels": 14
       },
-      "fetched_at": 1796486559
+      "fetched_at": 1796493756
     },
     "paris-hotels-eiffel-tower-view": {
-      "temp_c": 4.79,
-      "feels_like_c": 1.53,
-      "condition_id": 804,
-      "condition_main": "Clouds",
-      "condition_description": "overcast clouds",
+      "temp_c": 4.85,
+      "feels_like_c": 2.26,
+      "condition_id": 300,
+      "condition_main": "Drizzle",
+      "condition_description": "light intensity drizzle",
       "clouds_pct": 100,
-      "visibility_m": 8000,
+      "visibility_m": 10000,
       "sunrise": 1796455662,
       "sunset": 1796486117,
       "view_index": 72,
@@ -1764,19 +1764,19 @@
         "lng": 2.30702,
         "n_hotels": 28
       },
-      "fetched_at": 1796486560
+      "fetched_at": 1796493758
     },
     "paros-hotels-best-sea-views": {
-      "temp_c": 10.96,
-      "feels_like_c": 9.81,
-      "condition_id": 804,
+      "temp_c": 10.43,
+      "feels_like_c": 9.33,
+      "condition_id": 803,
       "condition_main": "Clouds",
-      "condition_description": "overcast clouds",
-      "clouds_pct": 93,
+      "condition_description": "broken clouds",
+      "clouds_pct": 67,
       "visibility_m": 10000,
       "sunrise": 1796447853,
       "sunset": 1796482931,
-      "view_index": 81,
+      "view_index": 84,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/Athens",
@@ -1785,20 +1785,20 @@
         "lng": 25.20621,
         "n_hotels": 10
       },
-      "fetched_at": 1796486561
+      "fetched_at": 1796493759
     },
     "perth-hotels-best-views": {
-      "temp_c": 19.33,
-      "feels_like_c": 19.43,
-      "condition_id": 804,
-      "condition_main": "Clouds",
-      "condition_description": "overcast clouds",
-      "clouds_pct": 100,
+      "temp_c": 18.53,
+      "feels_like_c": 18.68,
+      "condition_id": 800,
+      "condition_main": "Clear",
+      "condition_description": "clear sky",
+      "clouds_pct": 0,
       "visibility_m": 10000,
       "sunrise": 1796504605,
       "sunset": 1796555498,
-      "view_index": 80,
-      "view_rating": "Beautiful",
+      "view_index": 92,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "Australia/Perth",
       "coords": {
@@ -1806,7 +1806,7 @@
         "lng": 115.86837,
         "n_hotels": 10
       },
-      "fetched_at": 1796486562
+      "fetched_at": 1796493760
     },
     "phuket-hotels-best-beachfront-views": {
       "temp_c": 25.33,
@@ -1814,11 +1814,11 @@
       "condition_id": 500,
       "condition_main": "Rain",
       "condition_description": "light rain",
-      "clouds_pct": 40,
+      "clouds_pct": 20,
       "visibility_m": 10000,
-      "sunrise": 1796426809,
-      "sunset": 1796468864,
-      "view_index": 75,
+      "sunrise": 1796513238,
+      "sunset": 1796555284,
+      "view_index": 78,
       "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "Asia/Bangkok",
@@ -1827,40 +1827,40 @@
         "lng": 98.33371,
         "n_hotels": 16
       },
-      "fetched_at": 1796486563
+      "fetched_at": 1796493761
     },
     "pismo-beach-hotels-best-oceanfront-views": {
-      "temp_c": 9.36,
-      "feels_like_c": 9.36,
-      "condition_id": 803,
-      "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 67,
-      "visibility_m": null,
+      "temp_c": 13.75,
+      "feels_like_c": 12.85,
+      "condition_id": 800,
+      "condition_main": "Clear",
+      "condition_description": "clear sky",
+      "clouds_pct": 0,
+      "visibility_m": 10000,
       "sunrise": 1796482582,
       "sunset": 1796518235,
-      "view_index": 79,
-      "view_rating": "Good",
-      "visibility_source": "dropped",
+      "view_index": 92,
+      "view_rating": "Perfect",
+      "visibility_source": "primary",
       "timezone": "America/Los_Angeles",
       "coords": {
         "lat": 35.14711,
         "lng": -120.65502,
         "n_hotels": 10
       },
-      "fetched_at": 1796486564
+      "fetched_at": 1796493763
     },
     "playa-del-carmen-hotels-resorts-best-beachfront-views": {
-      "temp_c": 28.86,
-      "feels_like_c": 33.16,
+      "temp_c": 29.99,
+      "feels_like_c": 34.77,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
-      "clouds_pct": 8,
+      "clouds_pct": 6,
       "visibility_m": 10000,
-      "sunrise": 1796472650,
-      "sunset": 1796512025,
-      "view_index": 90,
+      "sunrise": 1796472649,
+      "sunset": 1796512023,
+      "view_index": 91,
       "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "America/Cancun",
@@ -1869,20 +1869,20 @@
         "lng": -87.03385,
         "n_hotels": 11
       },
-      "fetched_at": 1796486565
+      "fetched_at": 1796493764
     },
     "porto-hotels-best-views": {
-      "temp_c": 12.8,
-      "feels_like_c": 11.99,
+      "temp_c": 9.8,
+      "feels_like_c": 9.8,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
       "clouds_pct": 0,
-      "visibility_m": 10000,
+      "visibility_m": 8000,
       "sunrise": 1796456661,
       "sunset": 1796490362,
-      "view_index": 92,
-      "view_rating": "Perfect",
+      "view_index": 83,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/Lisbon",
       "coords": {
@@ -1890,19 +1890,19 @@
         "lng": -8.61681,
         "n_hotels": 17
       },
-      "fetched_at": 1796486567
+      "fetched_at": 1796493765
     },
     "prague-hotels-best-old-town-river-castle-views": {
-      "temp_c": -2.01,
-      "feels_like_c": -4.11,
+      "temp_c": -2.23,
+      "feels_like_c": -4.37,
       "condition_id": 701,
       "condition_main": "Mist",
       "condition_description": "mist",
       "clouds_pct": 100,
-      "visibility_m": 2900,
+      "visibility_m": 3200,
       "sunrise": 1796453065,
       "sunset": 1796482900,
-      "view_index": 19,
+      "view_index": 22,
       "view_rating": "Obscured",
       "visibility_source": "primary",
       "timezone": "Europe/Prague",
@@ -1911,20 +1911,20 @@
         "lng": 14.41406,
         "n_hotels": 18
       },
-      "fetched_at": 1796486568
+      "fetched_at": 1796493766
     },
     "puerto-varas-hotels-best-views": {
-      "temp_c": 20.21,
-      "feels_like_c": 19.93,
-      "condition_id": 804,
-      "condition_main": "Clouds",
-      "condition_description": "overcast clouds",
+      "temp_c": 23.21,
+      "feels_like_c": 23.7,
+      "condition_id": 500,
+      "condition_main": "Rain",
+      "condition_description": "light rain",
       "clouds_pct": 99,
-      "visibility_m": 10000,
+      "visibility_m": 8582,
       "sunrise": 1796461949,
       "sunset": 1796515936,
-      "view_index": 72,
-      "view_rating": "Good",
+      "view_index": 56,
+      "view_rating": "Fair",
       "visibility_source": "primary",
       "timezone": "America/Santiago",
       "coords": {
@@ -1932,19 +1932,19 @@
         "lng": -72.89256,
         "n_hotels": 3
       },
-      "fetched_at": 1796486569
+      "fetched_at": 1796493768
     },
     "puglia-hotels-best-views": {
-      "temp_c": 11.09,
-      "feels_like_c": 10.06,
-      "condition_id": 802,
+      "temp_c": 10.09,
+      "feels_like_c": 9.06,
+      "condition_id": 801,
       "condition_main": "Clouds",
-      "condition_description": "scattered clouds",
-      "clouds_pct": 33,
+      "condition_description": "few clouds",
+      "clouds_pct": 11,
       "visibility_m": 10000,
       "sunrise": 1796450289,
       "sunset": 1796484146,
-      "view_index": 88,
+      "view_index": 91,
       "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "Europe/Rome",
@@ -1953,20 +1953,20 @@
         "lng": 17.60193,
         "n_hotels": 9
       },
-      "fetched_at": 1796486570
+      "fetched_at": 1796493769
     },
     "rio-de-janeiro-luxury-hotels-best-beachfront-views": {
-      "temp_c": 24.09,
-      "feels_like_c": 24.49,
-      "condition_id": 804,
-      "condition_main": "Clouds",
-      "condition_description": "overcast clouds",
+      "temp_c": 22.96,
+      "feels_like_c": 23.27,
+      "condition_id": 501,
+      "condition_main": "Rain",
+      "condition_description": "moderate rain",
       "clouds_pct": 100,
       "visibility_m": 10000,
       "sunrise": 1796457570,
-      "sunset": 1796506068,
-      "view_index": 72,
-      "view_rating": "Good",
+      "sunset": 1796506069,
+      "view_index": 60,
+      "view_rating": "Fair",
       "visibility_source": "primary",
       "timezone": "America/Sao_Paulo",
       "coords": {
@@ -1974,18 +1974,18 @@
         "lng": -43.22043,
         "n_hotels": 16
       },
-      "fetched_at": 1796486571
+      "fetched_at": 1796493770
     },
     "rome-luxury-hotels-best-city-views": {
-      "temp_c": 10.64,
-      "feels_like_c": 9.04,
+      "temp_c": 8.36,
+      "feels_like_c": 7.23,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
       "clouds_pct": 0,
       "visibility_m": 10000,
       "sunrise": 1796451732,
-      "sunset": 1796485161,
+      "sunset": 1796485162,
       "view_index": 92,
       "view_rating": "Perfect",
       "visibility_source": "primary",
@@ -1995,20 +1995,20 @@
         "lng": 12.48126,
         "n_hotels": 18
       },
-      "fetched_at": 1796486572
+      "fetched_at": 1796493771
     },
     "saint-tropez-luxury-hotels-best-centre-ville-sea-views": {
-      "temp_c": 12.39,
-      "feels_like_c": 11.98,
-      "condition_id": 801,
+      "temp_c": 8.41,
+      "feels_like_c": 8.41,
+      "condition_id": 802,
       "condition_main": "Clouds",
-      "condition_description": "few clouds",
-      "clouds_pct": 23,
+      "condition_description": "scattered clouds",
+      "clouds_pct": 39,
       "visibility_m": 10000,
-      "sunrise": 1796453395,
-      "sunset": 1796486303,
-      "view_index": 89,
-      "view_rating": "Perfect",
+      "sunrise": 1796453396,
+      "sunset": 1796486304,
+      "view_index": 87,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/Paris",
       "coords": {
@@ -2016,19 +2016,19 @@
         "lng": 6.63521,
         "n_hotels": 7
       },
-      "fetched_at": 1796486573
+      "fetched_at": 1796493773
     },
     "salzburg-hotels-best-old-town-city-center-views": {
-      "temp_c": -2,
-      "feels_like_c": -2,
+      "temp_c": -1.99,
+      "feels_like_c": -1.99,
       "condition_id": 803,
       "condition_main": "Clouds",
       "condition_description": "broken clouds",
       "clouds_pct": 75,
-      "visibility_m": 7000,
+      "visibility_m": 6000,
       "sunrise": 1796452828,
       "sunset": 1796483797,
-      "view_index": 64,
+      "view_index": 53,
       "view_rating": "Fair",
       "visibility_source": "primary",
       "timezone": "Europe/Vienna",
@@ -2037,11 +2037,11 @@
         "lng": 13.03968,
         "n_hotels": 9
       },
-      "fetched_at": 1796486574
+      "fetched_at": 1796493774
     },
     "san-diego-hotels-best-beachfront-views": {
-      "temp_c": 13.91,
-      "feels_like_c": 13.13,
+      "temp_c": 17.37,
+      "feels_like_c": 16.7,
       "condition_id": 801,
       "condition_main": "Clouds",
       "condition_description": "few clouds",
@@ -2058,20 +2058,20 @@
         "lng": -117.22109,
         "n_hotels": 11
       },
-      "fetched_at": 1796486576
+      "fetched_at": 1796493775
     },
     "san-francisco-hotels-best-golden-gate-views": {
-      "temp_c": 8.18,
-      "feels_like_c": 7.53,
-      "condition_id": 803,
+      "temp_c": 11.77,
+      "feels_like_c": 10.96,
+      "condition_id": 801,
       "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 75,
+      "condition_description": "few clouds",
+      "clouds_pct": 20,
       "visibility_m": 10000,
       "sunrise": 1796483417,
       "sunset": 1796518243,
-      "view_index": 77,
-      "view_rating": "Good",
+      "view_index": 88,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "America/Los_Angeles",
       "coords": {
@@ -2079,11 +2079,11 @@
         "lng": -122.41276,
         "n_hotels": 12
       },
-      "fetched_at": 1796486577
+      "fetched_at": 1796493776
     },
     "best-ocean-view-hotels-santa-monica": {
-      "temp_c": 12.68,
-      "feels_like_c": 11.39,
+      "temp_c": 16.11,
+      "feels_like_c": 14.87,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -2100,11 +2100,11 @@
         "lng": -118.49199,
         "n_hotels": 10
       },
-      "fetched_at": 1796486578
+      "fetched_at": 1796493778
     },
     "santorini-hotels-best-oia-imerovigli-caldera-views": {
-      "temp_c": 11.6,
-      "feels_like_c": 10.49,
+      "temp_c": 12.16,
+      "feels_like_c": 11.13,
       "condition_id": 803,
       "condition_main": "Clouds",
       "condition_description": "broken clouds",
@@ -2121,20 +2121,20 @@
         "lng": 25.3991,
         "n_hotels": 15
       },
-      "fetched_at": 1796486579
+      "fetched_at": 1796493779
     },
     "seattle-hotels-best-space-needle-waterfront-views": {
-      "temp_c": 6.61,
-      "feels_like_c": 5.19,
-      "condition_id": 804,
+      "temp_c": 8.08,
+      "feels_like_c": 6.75,
+      "condition_id": 802,
       "condition_main": "Clouds",
-      "condition_description": "overcast clouds",
-      "clouds_pct": 100,
+      "condition_description": "scattered clouds",
+      "clouds_pct": 40,
       "visibility_m": 10000,
-      "sunrise": 1796485298,
+      "sunrise": 1796485297,
       "sunset": 1796516327,
-      "view_index": 72,
-      "view_rating": "Good",
+      "view_index": 84,
+      "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "America/Los_Angeles",
       "coords": {
@@ -2142,11 +2142,11 @@
         "lng": -122.33797,
         "n_hotels": 13
       },
-      "fetched_at": 1796486580
+      "fetched_at": 1796493780
     },
     "sedona-hotels-best-red-rock-views": {
-      "temp_c": 3.96,
-      "feels_like_c": 1.61,
+      "temp_c": 6.82,
+      "feels_like_c": 5.97,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -2163,20 +2163,20 @@
         "lng": -111.77888,
         "n_hotels": 9
       },
-      "fetched_at": 1796486581
+      "fetched_at": 1796493781
     },
     "seoul-hotels-best-views": {
       "temp_c": 8.42,
-      "feels_like_c": 6.9,
+      "feels_like_c": 6.27,
       "condition_id": 500,
       "condition_main": "Rain",
       "condition_description": "light rain",
       "clouds_pct": 100,
-      "visibility_m": 6000,
+      "visibility_m": 8000,
       "sunrise": 1796509935,
       "sunset": 1796544826,
-      "view_index": 43,
-      "view_rating": "Limited",
+      "view_index": 61,
+      "view_rating": "Fair",
       "visibility_source": "primary",
       "timezone": "Asia/Seoul",
       "coords": {
@@ -2184,11 +2184,11 @@
         "lng": 126.99454,
         "n_hotels": 17
       },
-      "fetched_at": 1796486582
+      "fetched_at": 1796493782
     },
     "seville-hotels-best-views": {
-      "temp_c": 19.14,
-      "feels_like_c": 18.57,
+      "temp_c": 16.52,
+      "feels_like_c": 15.95,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -2205,7 +2205,7 @@
         "lng": -5.99237,
         "n_hotels": 13
       },
-      "fetched_at": 1796486584
+      "fetched_at": 1796493784
     },
     "shanghai-hotels-best-views": {
       "temp_c": 21.96,
@@ -2226,11 +2226,11 @@
         "lng": 121.49853,
         "n_hotels": 11
       },
-      "fetched_at": 1796486585
+      "fetched_at": 1796493785
     },
     "sharm-el-sheikh-hotels-red-sea-view": {
-      "temp_c": 20.91,
-      "feels_like_c": 20,
+      "temp_c": 20.05,
+      "feels_like_c": 19.31,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -2247,15 +2247,15 @@
         "lng": 34.37352,
         "n_hotels": 7
       },
-      "fetched_at": 1796486586
+      "fetched_at": 1796493786
     },
     "shenzhen-hotels-best-views": {
-      "temp_c": 24.3,
-      "feels_like_c": 25.21,
+      "temp_c": 24.25,
+      "feels_like_c": 25.13,
       "condition_id": 802,
       "condition_main": "Clouds",
       "condition_description": "scattered clouds",
-      "clouds_pct": 41,
+      "clouds_pct": 42,
       "visibility_m": 10000,
       "sunrise": 1796511019,
       "sunset": 1796549955,
@@ -2268,39 +2268,39 @@
         "lng": 114.05407,
         "n_hotels": 6
       },
-      "fetched_at": 1796486587
+      "fetched_at": 1796493787
     },
     "sicily-hotels-best-etna-sea-views": {
-      "temp_c": 7.6,
-      "feels_like_c": 7.6,
+      "temp_c": 6.05,
+      "feels_like_c": 6.05,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
-      "clouds_pct": 98,
-      "visibility_m": null,
+      "clouds_pct": 100,
+      "visibility_m": 10000,
       "sunrise": 1796450477,
       "sunset": 1796485295,
       "view_index": 80,
       "view_rating": "Beautiful",
-      "visibility_source": "primary",
+      "visibility_source": "airport",
       "timezone": "Europe/Rome",
       "coords": {
         "lat": 37.88694,
         "lng": 14.81672,
         "n_hotels": 14
       },
-      "fetched_at": 1796486588
+      "fetched_at": 1796493789
     },
     "singapore-hotels-best-views": {
-      "temp_c": 27.99,
-      "feels_like_c": 33.89,
-      "condition_id": 500,
+      "temp_c": 26.99,
+      "feels_like_c": 31.13,
+      "condition_id": 501,
       "condition_main": "Rain",
-      "condition_description": "light rain",
+      "condition_description": "moderate rain",
       "clouds_pct": 75,
       "visibility_m": 10000,
-      "sunrise": 1796511248,
-      "sunset": 1796554623,
+      "sunrise": 1796511249,
+      "sunset": 1796554624,
       "view_index": 71,
       "view_rating": "Good",
       "visibility_source": "primary",
@@ -2310,11 +2310,11 @@
         "lng": 103.85316,
         "n_hotels": 15
       },
-      "fetched_at": 1796486589
+      "fetched_at": 1796493790
     },
     "sintra-hotels-best-views": {
-      "temp_c": 15.6,
-      "feels_like_c": 15.1,
+      "temp_c": 13.11,
+      "feels_like_c": 12.62,
       "condition_id": 801,
       "condition_main": "Clouds",
       "condition_description": "few clouds",
@@ -2322,7 +2322,7 @@
       "visibility_m": 10000,
       "sunrise": 1796456444,
       "sunset": 1796490958,
-      "view_index": 88,
+      "view_index": 90,
       "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "Europe/Lisbon",
@@ -2331,11 +2331,11 @@
         "lng": -9.40467,
         "n_hotels": 8
       },
-      "fetched_at": 1796486590
+      "fetched_at": 1796493791
     },
     "south-tyrol-hotels-best-views": {
-      "temp_c": -4.44,
-      "feels_like_c": -4.44,
+      "temp_c": -6.6,
+      "feels_like_c": -6.6,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -2352,19 +2352,19 @@
         "lng": 11.79282,
         "n_hotels": 16
       },
-      "fetched_at": 1796486592
+      "fetched_at": 1796493792
     },
     "stockholm-hotels-best-waterfront-views": {
-      "temp_c": 5,
-      "feels_like_c": 1.27,
-      "condition_id": 803,
+      "temp_c": 5.95,
+      "feels_like_c": 2.46,
+      "condition_id": 804,
       "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 75,
+      "condition_description": "overcast clouds",
+      "clouds_pct": 100,
       "visibility_m": 10000,
       "sunrise": 1796455462,
       "sunset": 1796478746,
-      "view_index": 83,
+      "view_index": 80,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/Stockholm",
@@ -2373,18 +2373,18 @@
         "lng": 18.07545,
         "n_hotels": 10
       },
-      "fetched_at": 1796486593
+      "fetched_at": 1796493794
     },
     "sydney-hotels-best-harbour-views": {
-      "temp_c": 21.98,
-      "feels_like_c": 22.53,
+      "temp_c": 21.53,
+      "feels_like_c": 22.06,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
-      "clouds_pct": 2,
+      "clouds_pct": 3,
       "visibility_m": 10000,
       "sunrise": 1796495838,
-      "sunset": 1796547296,
+      "sunset": 1796547298,
       "view_index": 92,
       "view_rating": "Perfect",
       "visibility_source": "primary",
@@ -2394,19 +2394,19 @@
         "lng": 151.21432,
         "n_hotels": 22
       },
-      "fetched_at": 1796486594
+      "fetched_at": 1796493795
     },
     "sao-paulo-hotels-best-views": {
-      "temp_c": 19.66,
-      "feels_like_c": 19.82,
-      "condition_id": 501,
-      "condition_main": "Rain",
-      "condition_description": "moderate rain",
-      "clouds_pct": 100,
-      "visibility_m": 10000,
+      "temp_c": 19.27,
+      "feels_like_c": 19.63,
+      "condition_id": 803,
+      "condition_main": "Clouds",
+      "condition_description": "broken clouds",
+      "clouds_pct": 75,
+      "visibility_m": 7000,
       "sunrise": 1796458326,
       "sunset": 1796506975,
-      "view_index": 60,
+      "view_index": 59,
       "view_rating": "Fair",
       "visibility_source": "primary",
       "timezone": "America/Sao_Paulo",
@@ -2415,11 +2415,11 @@
         "lng": -46.68432,
         "n_hotels": 10
       },
-      "fetched_at": 1796486595
+      "fetched_at": 1796493796
     },
     "tokyo-hotels-best-skyline-views": {
-      "temp_c": 12.12,
-      "feels_like_c": 11.42,
+      "temp_c": 12.62,
+      "feels_like_c": 11.95,
       "condition_id": 803,
       "condition_main": "Clouds",
       "condition_description": "broken clouds",
@@ -2436,19 +2436,19 @@
         "lng": 139.74893,
         "n_hotels": 24
       },
-      "fetched_at": 1796486596
+      "fetched_at": 1796493797
     },
     "toronto-hotels-best-skyline-views": {
-      "temp_c": 9.68,
-      "feels_like_c": 6.07,
-      "condition_id": 803,
+      "temp_c": 8.54,
+      "feels_like_c": 4.85,
+      "condition_id": 804,
       "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 75,
+      "condition_description": "overcast clouds",
+      "clouds_pct": 100,
       "visibility_m": 10000,
-      "sunrise": 1796474132,
+      "sunrise": 1796474130,
       "sunset": 1796506871,
-      "view_index": 77,
+      "view_index": 72,
       "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "America/Toronto",
@@ -2457,20 +2457,20 @@
         "lng": -79.39164,
         "n_hotels": 10
       },
-      "fetched_at": 1796486597
+      "fetched_at": 1796493799
     },
     "umhlanga-hotels-best-ocean-views": {
-      "temp_c": 21.36,
-      "feels_like_c": 21.33,
+      "temp_c": 20.36,
+      "feels_like_c": 20.46,
       "condition_id": 500,
       "condition_main": "Rain",
       "condition_description": "light rain",
-      "clouds_pct": 100,
+      "clouds_pct": 75,
       "visibility_m": 10000,
       "sunrise": 1796438867,
       "sunset": 1796489095,
-      "view_index": 60,
-      "view_rating": "Fair",
+      "view_index": 71,
+      "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "Africa/Johannesburg",
       "coords": {
@@ -2478,19 +2478,19 @@
         "lng": 31.0833,
         "n_hotels": 4
       },
-      "fetched_at": 1796486598
+      "fetched_at": 1796493800
     },
     "vancouver-hotels-best-city-waterfront-views": {
-      "temp_c": 6.69,
-      "feels_like_c": 4.16,
-      "condition_id": 701,
-      "condition_main": "Mist",
-      "condition_description": "mist",
+      "temp_c": 7.25,
+      "feels_like_c": 4.56,
+      "condition_id": 804,
+      "condition_main": "Clouds",
+      "condition_description": "overcast clouds",
       "clouds_pct": 100,
-      "visibility_m": 8047,
-      "sunrise": 1796485893,
+      "visibility_m": 10000,
+      "sunrise": 1796485894,
       "sunset": 1796516107,
-      "view_index": 65,
+      "view_index": 72,
       "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "America/Vancouver",
@@ -2499,15 +2499,15 @@
         "lng": -123.1202,
         "n_hotels": 14
       },
-      "fetched_at": 1796486600
+      "fetched_at": 1796493801
     },
     "vancouver-island-hotels-best-views": {
-      "temp_c": 3.6,
-      "feels_like_c": 2.18,
+      "temp_c": 4.04,
+      "feels_like_c": 2.25,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
-      "clouds_pct": 99,
+      "clouds_pct": 100,
       "visibility_m": 10000,
       "sunrise": 1796486080,
       "sunset": 1796516565,
@@ -2520,11 +2520,11 @@
         "lng": -124.46223,
         "n_hotels": 7
       },
-      "fetched_at": 1796486601
+      "fetched_at": 1796493802
     },
     "venice-hotels-best-canal-views": {
-      "temp_c": 7.95,
-      "feels_like_c": 5.99,
+      "temp_c": 5.92,
+      "feels_like_c": 2.92,
       "condition_id": 800,
       "condition_main": "Clear",
       "condition_description": "clear sky",
@@ -2541,19 +2541,19 @@
         "lng": 12.33739,
         "n_hotels": 15
       },
-      "fetched_at": 1796486602
+      "fetched_at": 1796493804
     },
     "vienna-hotels-best-city-centre-cathedral-views": {
-      "temp_c": -2.11,
-      "feels_like_c": -6.56,
-      "condition_id": 803,
+      "temp_c": -1.91,
+      "feels_like_c": -6.32,
+      "condition_id": 804,
       "condition_main": "Clouds",
-      "condition_description": "broken clouds",
-      "clouds_pct": 75,
+      "condition_description": "overcast clouds",
+      "clouds_pct": 100,
       "visibility_m": 10000,
       "sunrise": 1796452123,
-      "sunset": 1796482901,
-      "view_index": 83,
+      "sunset": 1796482899,
+      "view_index": 80,
       "view_rating": "Beautiful",
       "visibility_source": "primary",
       "timezone": "Europe/Vienna",
@@ -2562,20 +2562,20 @@
         "lng": 16.37553,
         "n_hotels": 15
       },
-      "fetched_at": 1796486603
+      "fetched_at": 1796493805
     },
     "virginia-beach-hotels-oceanfront-views": {
-      "temp_c": 20.41,
-      "feels_like_c": 20.86,
-      "condition_id": 802,
-      "condition_main": "Clouds",
-      "condition_description": "scattered clouds",
-      "clouds_pct": 40,
+      "temp_c": 23.52,
+      "feels_like_c": 23.83,
+      "condition_id": 800,
+      "condition_main": "Clear",
+      "condition_description": "clear sky",
+      "clouds_pct": 0,
       "visibility_m": 10000,
       "sunrise": 1796472118,
       "sunset": 1796507250,
-      "view_index": 84,
-      "view_rating": "Beautiful",
+      "view_index": 92,
+      "view_rating": "Perfect",
       "visibility_source": "primary",
       "timezone": "America/New_York",
       "coords": {
@@ -2583,19 +2583,19 @@
         "lng": -75.98342,
         "n_hotels": 14
       },
-      "fetched_at": 1796486604
+      "fetched_at": 1796493806
     },
     "washington-dc-hotels-best-national-mall-views": {
-      "temp_c": 16.7,
-      "feels_like_c": 16.7,
-      "condition_id": 701,
-      "condition_main": "Mist",
-      "condition_description": "mist",
-      "clouds_pct": 100,
+      "temp_c": 19.31,
+      "feels_like_c": 19.28,
+      "condition_id": 803,
+      "condition_main": "Clouds",
+      "condition_description": "broken clouds",
+      "clouds_pct": 75,
       "visibility_m": 10000,
-      "sunrise": 1796472701,
+      "sunrise": 1796472700,
       "sunset": 1796507172,
-      "view_index": 72,
+      "view_index": 77,
       "view_rating": "Good",
       "visibility_source": "primary",
       "timezone": "America/New_York",
@@ -2604,11 +2604,11 @@
         "lng": -77.03179,
         "n_hotels": 12
       },
-      "fetched_at": 1796486605
+      "fetched_at": 1796493807
     },
     "zurich-hotels-best-old-town-lake-views": {
-      "temp_c": 0.12,
-      "feels_like_c": -4.22,
+      "temp_c": -0.15,
+      "feels_like_c": -3.27,
       "condition_id": 804,
       "condition_main": "Clouds",
       "condition_description": "overcast clouds",
@@ -2625,7 +2625,7 @@
         "lng": 8.54173,
         "n_hotels": 11
       },
-      "fetched_at": 1796486606
+      "fetched_at": 1796493808
     }
   }
 }
