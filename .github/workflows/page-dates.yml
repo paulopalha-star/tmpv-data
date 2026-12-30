@@ -61,7 +61,7 @@ jobs:
           from functools import lru_cache
           from pathlib import Path
 
-          SINCE = "2026-11-22"                    # o site novo entrou: o que já existia nesse dia não tem data de nascimento
+          SINCE = "2026-11-22"                    # o site novo entrou. O que já existia não tem data nenhuma até mudar; este dia nunca é uma data
           FILES = ("destinations.json", "hotels.json", "view_subjects.json", "certificate.json")
           OUT = "data/page_dates.json"
           SP = timezone(timedelta(hours=-3))      # São Paulo não tem hora de Verão desde 2019
@@ -172,7 +172,7 @@ jobs:
                                         sorted([norm(b.get("room_name")), norm(b.get("description"))] for b in c.get("best_picks") or []),
                                         sorted([norm(s.get("name")), norm(s.get("note"))] for s in c.get("public_spaces") or [])])
                           pics.update({image_id(u): (u, a) for u, a in _cert_images(c)})
-                      out[_s(h, "Hotel ID")] = {"kind": "hotel", "name": f"{_s(h, 'Hotel')}, {name}", "images": pics, "texts": texts}
+                      out[_s(h, "Hotel ID")] = {"kind": "hotel", "dest": dest_slug(d), "name": f"{_s(h, 'Hotel')}, {name}", "images": pics, "texts": texts}
               return out
 
 
@@ -230,6 +230,11 @@ jobs:
                   return out
 
 
+          def who(page: dict) -> dict:
+              """De quem é a linha. Num hotel, dest = o slug do destino (a Central precisa dele para rever um destino inteiro)."""
+              return {k: page[k] for k in ("kind", "name", "dest") if k in page}
+
+
           def step(state: dict, before: dict, now: dict, sha: str, day: str, same=same_bytes) -> None:
               """Um commit: o que nasceu, o que mudou, o que saiu."""
               pages, alias = state["pages"], state["image_alias"]
@@ -237,10 +242,10 @@ jobs:
               for key, page in now.items():
                   fp, row = print_of(page, alias), pages.get(key)
                   if row is None:
-                      pages[key] = {"kind": page["kind"], "name": page["name"], "published": day, "updated": None, "reviewed": None,
+                      pages[key] = {**who(page), "published": day, "updated": None, "reviewed": None,
                                     "print": fp, "commit": sha[:10]}
                       continue
-                  row["name"] = page["name"]
+                  row.update(who(page))
                   back = row.pop("gone", None)
                   if row["print"] != fp or back:
                       row["print"] = fp
@@ -268,7 +273,7 @@ jobs:
                   early = repo.commits(head, f"--until={SINCE}T23:59:59-03:00")
                   start = early[-1][0]
                   before = pages_of(repo.data(start))
-                  state["pages"] = {k: {"kind": p["kind"], "name": p["name"], "published": None, "updated": SINCE, "reviewed": None,
+                  state["pages"] = {k: {**who(p), "published": None, "updated": None, "reviewed": None,
                                         "print": print_of(p, {}), "commit": None} for k, p in before.items()}
               else:
                   state.update(image_alias=dict(old["image_alias"]), pages={k: dict(v) for k, v in old["pages"].items()})
@@ -312,7 +317,7 @@ jobs:
                   out.write_text(text, encoding="utf-8")
               print(f"page dates: {len(new['pages'])} pages, {len(moved)} with a new date, data at {new['data_commit'][:10]}")
               for k in moved[:40]:
-                  print("  ", k, new["pages"][k]["name"], new["pages"][k]["updated"] or new["pages"][k]["published"])
+                  print("  ", k, new["pages"][k]["name"], new["pages"][k]["updated"] or new["pages"][k]["published"] or "-")
               return 0
 
 
