@@ -1,0 +1,333 @@
+# GERADO: não editar aqui. Fonte: tmpv-projects, tools/page_dates/ (make_workflow.py junta este cabeçalho e o page_dates.py).
+# Calcula data/page_dates.json (Published, Updated, Reviewed de cada página) depois de cada mudança de dados.
+name: Page dates
+on:
+  # Corre quando a página do GitHub acaba de publicar um commit. Um «on: push» não servia: os commits
+  # do «Actualizar dados» e da Central trazem [skip ci], que o cala.
+  page_build:
+  # Rede de segurança, de 2 em 2 horas: se um cálculo falhar, o seguinte apanha tudo o que ficou para trás.
+  workflow_run:
+    workflows: ["Refresh weather cache"]
+    types: [completed]
+  workflow_dispatch:
+concurrency:
+  group: page-dates
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  dates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: /data/page_dates.json
+          sparse-checkout-cone-mode: false
+      - name: Compute and push if changed
+        run: |
+          cat > "$RUNNER_TEMP/page_dates.py" <<'PAGE_DATES_PY'
+          #!/usr/bin/env python3
+          """As datas das páginas (Published, Updated, Reviewed): o ÚNICO sítio que as calcula (missão DT, 30 Dez 2026).
+
+          Corre dentro do repositório tmpv-data (workflow «Page dates», que leva uma cópia deste ficheiro) e escreve
+          data/page_dates.json. A construção do site só LÊ esse ficheiro. Nada aqui depende do dia em que corre: a data de uma
+          mudança é a do commit que a trouxe, no fuso de São Paulo. Correr duas vezes, ou recomeçar do zero, dá o mesmo.
+
+            python3 page_dates.py                 continua do último commit já visto (ou começa do zero, se não há ficheiro)
+            python3 page_dates.py --all           recomeça do zero, pela história; as revisões e os H1 guardados ficam
+            python3 page_dates.py --h1 h1.json    troca a tabela dos H1 que vivem no código do site (ver h1_history.py)
+
+          O que conta: o que a página MOSTRA. Destino: nome, introdução, hotéis (nome, Summary, fotografia do cartão), vistas
+          (nome, texto, imagem), perguntas e respostas. Hotel: nome, frase curta, About, vistas (nome, texto, factos, imagem),
+          fotografias e, nos certificados, os textos e as fotografias do certificado. O Summary NÃO aparece na página do hotel:
+          só conta para o destino. O que não conta: tudo o resto (frases «right now», tempo, aeroportos, links, títulos e
+          descrições do Google, ordem) e as mudanças só de pontuação, espaços, aspas ou maiúsculas.
+          """
+          from __future__ import annotations
+
+          import argparse
+          import hashlib
+          import json
+          import re
+          import subprocess
+          import sys
+          import unicodedata
+          import urllib.request
+          from datetime import datetime, timedelta, timezone
+          from functools import lru_cache
+          from pathlib import Path
+
+          SINCE = "2026-11-22"                    # o site novo entrou: o que já existia nesse dia não tem data de nascimento
+          FILES = ("destinations.json", "hotels.json", "view_subjects.json", "certificate.json")
+          OUT = "data/page_dates.json"
+          SP = timezone(timedelta(hours=-3))      # São Paulo não tem hora de Verão desde 2019
+          ABOUT = ("Datas das páginas. Escrito pelo workflow «Page dates»; não editar à mão. "
+                   "Regras e código: tmpv-projects, tools/page_dates/.")
+
+
+          # ── comparar textos e imagens ─────────────────────────────────────────
+
+          def norm(text) -> str:
+              """O texto sem pontuação, espaços, aspas nem maiúsculas. «1.5» e «15» continuam diferentes."""
+              return _norm(str(text or ""))
+
+
+          @lru_cache(maxsize=None)
+          def _norm(text: str) -> str:
+              t = unicodedata.normalize("NFKC", text).casefold()
+              t = re.sub(r"(?<=\d)[.,](?=\d{1,2}(?!\d))", "\x00", t)
+              return "".join(c for c in t if c == "\x00" or unicodedata.category(c)[0] in "LNMS" and c not in "`´^¨")
+
+
+          def image_id(url) -> str:
+              """O nome da fotografia no Cloudflare, sem a versão (/public, /card…)."""
+              u = str(url or "").strip().split("?")[0]
+              m = re.match(r"https?://imagedelivery\.net/[^/]+/(.+?)/[^/]+$", u)
+              return m.group(1) if m else u
+
+
+          def same_bytes(a: str, b: str, seen={}) -> bool:
+              """As duas moradas dão o mesmo ficheiro? Se uma delas já não abre, não se sabe: conta como diferente."""
+              def get(u):
+                  if u not in seen:
+                      try:
+                          with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "page-dates"}), timeout=20) as r:
+                              seen[u] = hashlib.sha256(r.read()).hexdigest()
+                      except Exception:  # noqa: BLE001
+                          seen[u] = None
+                  return seen[u]
+              return bool(get(a)) and get(a) == get(b)
+
+
+          # ── o que cada página mostra ──────────────────────────────────────────
+
+          def _s(row, key):
+              return str((row or {}).get(key) or "").strip()
+
+
+          def _split(value):
+              return [p.strip() for p in str(value or "").split(",") if p.strip()]
+
+
+          def dest_slug(d):
+              return _s(d, "slug").rstrip("/").split("/")[-1]
+
+
+          def certified(h):
+              return _s(h, "Certified") != "" and _s(h, "Certified").lower() != "false"
+
+
+          def _cert_images(c):
+              out = [(c.get("promise") or {}).get("photo"), c.get("hero_image")]
+              for it in (c.get("best_picks") or []) + (c.get("public_spaces") or []):
+                  out += [it.get("image"), *(it.get("images") or [])]
+              return [(i.get("url"), i.get("alt")) for i in out if i and i.get("url")]
+
+
+          def pages_of(data: dict) -> dict:
+              """{chave: {kind, name, texts, images: {id: (url, legenda)}}}. As regras de que páginas existem são as do build."""
+              hotels = [h for h in data["hotels.json"] if _s(h, "Status") in ("", "Active")]
+              views = {(_s(v, "Destination"), _s(v, "Name")): v for v in data["view_subjects.json"]
+                       if _s(v, "Status").lower() in ("", "active") and _s(v, "Name")}
+              certs = {_s(c, "hotel_id"): c for c in data["certificate.json"] or []}
+              by_dest: dict = {}
+              for h in hotels:
+                  by_dest.setdefault(_s(h, "Destination"), []).append(h)
+              out = {}
+              for d in data["destinations.json"]:
+                  name = _s(d, "destination")
+                  here = by_dest.get(name) or []
+                  if not here:
+                      continue
+                  shown = sorted({n for h in here for n in _split(h.get("View Subjects")) if (name, n) in views})
+                  pics = {image_id(h.get("Image CDN URL")): (h.get("Image CDN URL"), h.get("Alt Text")) for h in here if _s(h, "Image CDN URL")}
+                  pics.update({image_id(views[name, n].get("CDN Image URL")): (views[name, n].get("CDN Image URL"), "")
+                               for n in shown if _s(views[name, n], "CDN Image URL")})
+                  out[dest_slug(d)] = {"kind": "destination", "name": name, "images": pics, "texts": [
+                      norm(name), norm(d.get("intro")),
+                      sorted([_s(h, "Hotel ID"), norm(h.get("Hotel")), norm(h.get("Summary"))] for h in here),
+                      [[norm(n), norm(views[name, n].get("Why This View"))] for n in shown],
+                      sorted([norm(q.get("question")), norm(q.get("answer"))] for q in d.get("faqs") or [])]}
+                  for h in here:
+                      mine = sorted(n for n in _split(h.get("View Subjects")) if (name, n) in views)
+                      pics = {image_id(i.get("url")): (i.get("url"), i.get("alt")) for i in h.get("Images") or [] if i.get("url")}
+                      if not pics and _s(h, "Image CDN URL"):
+                          pics = {image_id(h["Image CDN URL"]): (h["Image CDN URL"], h.get("Alt Text"))}
+                      pics.update({image_id(views[name, n].get("CDN Image URL")): (views[name, n].get("CDN Image URL"), "")
+                                   for n in mine if _s(views[name, n], "CDN Image URL")})
+                      texts = [norm(h.get("Hotel")), norm(h.get("Hotel Tagline")), norm(h.get("Description ⚙")),
+                               [[norm(n), norm(_s(views[name, n], "View Intro") or views[name, n].get("Why This View")),
+                                 *[norm(views[name, n].get(f"Fun Fact {i}")) for i in (1, 2, 3)]] for n in mine]]
+                      c = certs.get(_s(h, "Hotel ID")) if certified(h) else None
+                      if c:
+                          p, rooms = c.get("promise") or {}, c.get("rooms") or {}
+                          texts.append([norm(p.get("quote")), norm(p.get("name")), norm(p.get("title")), _s(c, "video_url"),
+                                        norm(rooms.get("total")), norm(rooms.get("pct_with_view")),
+                                        sorted([norm(m.get(k)) for k in ("text", "frequency", "daypart")] for m in c.get("moments") or []),
+                                        sorted([norm(e.get("name")), norm(e.get("predicate"))] for e in c.get("enhancers") or []),
+                                        sorted([norm(b.get("room_name")), norm(b.get("description"))] for b in c.get("best_picks") or []),
+                                        sorted([norm(s.get("name")), norm(s.get("note"))] for s in c.get("public_spaces") or [])])
+                          pics.update({image_id(u): (u, a) for u, a in _cert_images(c)})
+                      out[_s(h, "Hotel ID")] = {"kind": "hotel", "name": f"{_s(h, 'Hotel')}, {name}", "images": pics, "texts": texts}
+              return out
+
+
+          def find_moved(before: dict, now: dict, alias: dict, same=same_bytes) -> None:
+              """Uma fotografia igual com morada nova não é uma fotografia nova: alias[nova] = a que já se conhecia."""
+              for key, page in now.items():
+                  old = (before.get(key) or {}).get("images")
+                  if not old:
+                      continue
+                  known = {alias.get(i, i) for i in old}
+                  gone = {i: v for i, v in old.items() if i not in page["images"]}
+                  for i, (url, alt) in page["images"].items():
+                      if i in old or i in alias or i in known:
+                          continue
+                      twin = next((g for g, (_, a) in gone.items() if norm(alt) and norm(a) == norm(alt)), None) \
+                          or next((g for g, (u, _) in gone.items() if same(u, url)), None)
+                      if twin:
+                          alias[i] = alias.get(twin, twin)
+
+
+          def print_of(page: dict, alias: dict) -> str:
+              """A impressão digital do que a página mostra."""
+              raw = [page["texts"], sorted({alias.get(i, i) for i in page["images"]})]
+              return hashlib.sha256(json.dumps(raw, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+          # ── andar pela história ───────────────────────────────────────────────
+
+          class Repo:
+              def __init__(self, path):
+                  self.path, self._last = str(path), {}
+
+              def git(self, *a, check=True) -> str:
+                  r = subprocess.run(["git", "-C", self.path, *a], capture_output=True, text=True)
+                  if check and r.returncode:
+                      raise SystemExit(f"git {' '.join(a[:3])}: {r.stderr.strip()[-300:]}")
+                  return r.stdout if r.returncode == 0 else ""
+
+              def has(self, sha: str, head: str) -> bool:
+                  """Esse commit está na história de head?"""
+                  return bool(sha) and subprocess.run(["git", "-C", self.path, "merge-base", "--is-ancestor", sha, head], capture_output=True).returncode == 0
+
+              def commits(self, span: str, *more) -> list:
+                  out = self.git("log", "--reverse", "--first-parent", "--format=%H %ct", *more, span, "--", *[f"data/{f}" for f in FILES])
+                  return [(h, datetime.fromtimestamp(int(t), SP).date().isoformat()) for h, t in (x.split() for x in out.splitlines())]
+
+              def data(self, sha: str) -> dict:
+                  """Os ficheiros nesse commit; os que não mudaram desde o anterior não se lêem outra vez."""
+                  out = {}
+                  for f in FILES:
+                      blob = self.git("rev-parse", "--verify", "--quiet", f"{sha}:data/{f}", check=False).strip()
+                      if self._last.get(f, ("",))[0] != blob:
+                          self._last[f] = (blob, json.loads(self.git("cat-file", "blob", blob)) if blob else [])
+                      out[f] = self._last[f][1]
+                  return out
+
+
+          def step(state: dict, before: dict, now: dict, sha: str, day: str, same=same_bytes) -> None:
+              """Um commit: o que nasceu, o que mudou, o que saiu."""
+              pages, alias = state["pages"], state["image_alias"]
+              find_moved(before, now, alias, same)
+              for key, page in now.items():
+                  fp, row = print_of(page, alias), pages.get(key)
+                  if row is None:
+                      pages[key] = {"kind": page["kind"], "name": page["name"], "published": day, "updated": None, "reviewed": None,
+                                    "print": fp, "commit": sha[:10]}
+                      continue
+                  row["name"] = page["name"]
+                  back = row.pop("gone", None)
+                  if row["print"] != fp or back:
+                      row["print"] = fp
+                      if day != row["published"]:             # os acertos do próprio dia fazem parte da publicação
+                          row.update(updated=day, commit=sha[:10])
+              for key, row in pages.items():
+                  if key not in now:
+                      row.setdefault("gone", day)             # a página saiu: se voltar, sabe-se quando nasceu
+
+
+          def with_h1(state: dict) -> None:
+              """O H1 de alguns destinos vive no código do site: a data em que mudou vem da tabela h1."""
+              for slug, h in state["h1"].items():
+                  row = state["pages"].get(slug)
+                  if row and h.get("date") and h["date"] > max(row["updated"] or "", row["published"] or ""):
+                      row.update(updated=h["date"], commit=h["commit"])
+
+
+          def compute(repo: Repo, old: dict | None, head: str = "HEAD", fresh: bool = False, h1: dict | None = None, same=same_bytes) -> dict:
+              old = old or {}
+              state = {"_about": ABOUT, "since": SINCE, "data_commit": "", "inputs": {}, "h1": h1 if h1 is not None else old.get("h1") or {},
+                       "image_alias": {}, "pages": {}}
+              start = old.get("data_commit") or ""
+              if fresh or not old.get("pages") or not repo.has(start, head):
+                  early = repo.commits(head, f"--until={SINCE}T23:59:59-03:00")
+                  start = early[-1][0]
+                  before = pages_of(repo.data(start))
+                  state["pages"] = {k: {"kind": p["kind"], "name": p["name"], "published": None, "updated": SINCE, "reviewed": None,
+                                        "print": print_of(p, {}), "commit": None} for k, p in before.items()}
+              else:
+                  state.update(image_alias=dict(old["image_alias"]), pages={k: dict(v) for k, v in old["pages"].items()})
+                  before = pages_of(repo.data(start))
+              last = start
+              for sha, day in repo.commits(f"{start}..{head}"):
+                  now = pages_of(repo.data(sha))
+                  step(state, before, now, sha, day, same)
+                  before, last = now, sha
+              for key, row in (old.get("pages") or {}).items():           # uma revisão é de uma pessoa: nunca se perde
+                  if key in state["pages"]:
+                      state["pages"][key]["reviewed"] = row.get("reviewed")
+              with_h1(state)
+              state["data_commit"] = last
+              state["inputs"] = {f: hashlib.sha256(subprocess.run(["git", "-C", repo.path, "show", f"{last}:data/{f}"], capture_output=True).stdout).hexdigest()
+                                 for f in FILES}
+              state["pages"] = dict(sorted(state["pages"].items()))
+              return state
+
+
+          def dump(state: dict) -> str:
+              """Uma página por linha: a história do ficheiro lê-se bem."""
+              head = {k: v for k, v in state.items() if k != "pages"}
+              rows = ",\n".join(f"  {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in state["pages"].items())
+              return json.dumps(head, ensure_ascii=False, indent=1)[:-2] + ',\n "pages": {\n' + rows + "\n }\n}\n"
+
+
+          def main() -> int:
+              ap = argparse.ArgumentParser()
+              ap.add_argument("--repo", default=".")
+              ap.add_argument("--all", action="store_true")
+              ap.add_argument("--h1")
+              a = ap.parse_args()
+              out = Path(a.repo) / OUT
+              old = json.loads(out.read_text(encoding="utf-8")) if out.exists() else None
+              new = compute(Repo(a.repo), old, fresh=a.all, h1=json.loads(Path(a.h1).read_text(encoding="utf-8")) if a.h1 else None)
+              was = (old or {}).get("pages") or {}
+              moved = [k for k, v in new["pages"].items() if any(v[x] != was.get(k, {}).get(x) for x in ("published", "updated", "reviewed"))]
+              text = dump(new)
+              if not out.exists() or out.read_text(encoding="utf-8") != text:
+                  out.write_text(text, encoding="utf-8")
+              print(f"page dates: {len(new['pages'])} pages, {len(moved)} with a new date, data at {new['data_commit'][:10]}")
+              for k in moved[:40]:
+                  print("  ", k, new["pages"][k]["name"], new["pages"][k]["updated"] or new["pages"][k]["published"])
+              return 0
+
+
+          if __name__ == "__main__":
+              sys.exit(main())
+          PAGE_DATES_PY
+          git config user.name "tmpv-dates-bot"
+          git config user.email "actions@github.com"
+          for turn in 1 2 3 4 5; do
+            python3 "$RUNNER_TEMP/page_dates.py"
+            git add data/page_dates.json
+            if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+            git commit -q -m "page dates [skip ci]"
+            if git push -q origin HEAD:main; then exit 0; fi
+            git fetch -q origin main && git reset -q --hard origin/main   # alguem enviou entretanto: recomeca do que la esta
+            sleep 3
+          done
+          exit 1
